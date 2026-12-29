@@ -36,7 +36,7 @@ jobs:
       - name: Preview only (hidden from search engines, page fallback for GitHub Pages)
         run: |
           printf 'User-agent: *\nDisallow: /\n' > out/robots.txt
-          for f in $(find out -name '*.html' -not -path 'out/admin/*'); do sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' "$f"; done
+          for f in $(find out -name '*.html' -not -path 'out/admin/*'); do sed -i -E 's#<meta name="robots"[^>]*>##g; s#<head>#<head><meta name="robots" content="noindex, nofollow">#' "$f"; done
           cp out/index.html out/404.html
           rm -rf out/api out/admin out/.htaccess
           touch out/.nojekyll
