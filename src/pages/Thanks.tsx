@@ -13,7 +13,7 @@ export default function Thanks() {
   return (
     <div className="wrap grid min-h-[78vh] items-center gap-x-20 gap-y-14 py-16 lg:grid-cols-[1.2fr_1fr] lg:py-24">
       <div>
-        <Crown className="h-16 w-auto text-gold" />
+        <Crown className="h-16 w-auto" />
         <h1 className="h1 mt-7">{o ? fill(h.title, { name: o.name }) : h.titlePlain}</h1>
         <p className="mt-6 max-w-[34rem] text-[1.15rem] leading-relaxed text-haze">{o ? (o.paid ? h.paid : fill(h.text, { id: o.id })) : h.none}</p>
         <div className="mt-8 flex flex-wrap gap-3">

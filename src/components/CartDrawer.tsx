@@ -30,7 +30,7 @@ export default function CartDrawer() {
           {lines.length === 0 ? (
             <div className="grid flex-1 place-items-center px-6 text-center">
               <div>
-                <Crown className="mx-auto h-16 text-gold-deep" />
+                <Crown deep className="mx-auto h-16" />
                 <p className="mt-6 text-[1.15rem]">{t.cart.empty}</p>
                 <Link to={to('shop')} onClick={shut} className="btn-wine mt-6">{t.cart.emptyCta}</Link>
               </div>

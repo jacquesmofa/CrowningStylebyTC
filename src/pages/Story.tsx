@@ -33,7 +33,7 @@ export default function Story() {
       <section className="on-silk bg-silk text-wine">
         <div className="grid items-stretch lg:grid-cols-2">
           <div className="order-2 flex flex-col justify-center px-5 py-16 sm:px-8 lg:order-1 lg:px-[6vw] lg:py-28">
-            <Crown className="h-14 w-auto self-start text-gold-deep" />
+            <Crown deep className="h-14 w-auto self-start" />
             <p className="mt-8 font-display" style={{ fontSize: 'clamp(2.4rem, 4.4vw, 4.2rem)', lineHeight: 1.05 }}>{s.end}</p>
             <p className="mt-6 text-[1.15rem]">{s.sign}</p>
             <div className="mt-8 flex flex-wrap gap-3"><Link to={to('fragrance')} className="btn-wine">{t.nav.fragrance}</Link><Link to={to('shop')} className="btn-wine-line">{t.nav.shop}</Link></div>

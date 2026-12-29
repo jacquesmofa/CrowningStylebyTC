@@ -11,5 +11,5 @@
 - **Shapes:** stairs, arches (alcoves), square buttons, thin gold rules. No rounded cards, no shadows on boxes.
 - **Signature:** the staircase. Products climb it on the home page, fragrances on their page, her life story on Our story, payment methods, the phone menu, the order steps. Candle light follows the pointer on the first screen.
 - **Second moment:** palace doors that open on the two houses, Fragrance and T-Flawless.
-- **Logo:** redrawn as a vector from her shopping bag (`public/brand/`, `src/components/Logo.tsx`).
+- **Logo:** redrawn as a vector from her shopping bag, in polished gold (bronze #A66E30 → gold #DDA64F → light #F8E0A6), asked for by the client on 28 Dec 2026. Files in `public/brand/`, component `src/components/Logo.tsx`; `<Crown deep>` on light backgrounds.
 - **Words:** Terclaire speaks plainly, in the first person on her story, never promising results. Products are cosmetics: no whitening, healing or medical claims beyond the names printed on the packaging.
