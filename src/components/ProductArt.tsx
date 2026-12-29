@@ -34,7 +34,7 @@ export default function ProductArt({ p, className = '', sizes = '200px', eager =
       {p.shape === 'dropper' && <path d={`M${c - 13} 62V22q0-18 13-18t13 18v40M${c - 28} 62h56v48h-56zM${c - 20} 110h40v26h-40z`} fill="#DDAE62" fillOpacity=".16" />}
       <rect x="6" y={top} width={w - 12} height={h - top - 6} rx={jar ? 20 : 14} fill="#17100F" fillOpacity=".55" />
       <rect x="20" y={top + 22} width={w - 40} height={h - top - 56} rx="8" strokeOpacity=".7" strokeWidth="1.4" />
-      <g fill="#EBC588" stroke="none" textAnchor="middle" fontFamily="Italiana, Georgia, serif">
+      <g aria-hidden="true" fill="#EBC588" stroke="none" textAnchor="middle" fontFamily="Italiana, Georgia, serif">
         <text x={c} y={top + 66} fontSize={jar ? 25 : 18.5}>
           T-Flawless
         </text>
