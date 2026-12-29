@@ -1,0 +1,361 @@
+{
+  "products": [
+    {
+      "slug": "body-lotion",
+      "code": "PRD-001",
+      "name": "Body Lotion",
+      "size": "500 ml",
+      "price": 28000,
+      "category": "corps",
+      "shape": "pump",
+      "image": "/media/produits/body-lotion.webp",
+      "available": true,
+      "fr": {
+        "kind": "Lait corporel",
+        "line": "Le lait de tous les jours, pour tout le corps.",
+        "use": "Étalez sur peau propre, encore un peu humide après la douche. Massez jusqu’à ce que le lait ait disparu."
+      },
+      "en": {
+        "kind": "Body lotion",
+        "line": "The everyday lotion, for the whole body.",
+        "use": "Spread on clean skin, still slightly damp after the shower. Massage until the lotion disappears."
+      }
+    },
+    {
+      "slug": "face-serum",
+      "code": "PRD-002",
+      "name": "Face Serum",
+      "size": "50 ml",
+      "price": 12000,
+      "category": "visage",
+      "shape": "dropper",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Sérum visage",
+        "line": "Quelques gouttes avant la crème.",
+        "use": "Déposez deux à trois gouttes sur le visage propre et sec, tapotez du bout des doigts, puis appliquez votre crème."
+      },
+      "en": {
+        "kind": "Face serum",
+        "line": "A few drops before your cream.",
+        "use": "Place two or three drops on a clean, dry face, pat in with your fingertips, then apply your cream."
+      }
+    },
+    {
+      "slug": "molato-soap",
+      "code": "PRD-003",
+      "name": "Molato Soap",
+      "size": "300 ml",
+      "price": 13000,
+      "category": "bain",
+      "shape": "jar",
+      "image": "/media/produits/molato-soap.webp",
+      "available": true,
+      "fr": {
+        "kind": "Savon crémeux en pot",
+        "line": "Un savon riche, à prélever dans le pot.",
+        "use": "Prélevez une noisette, faites mousser sur peau mouillée, massez, puis rincez à l’eau claire."
+      },
+      "en": {
+        "kind": "Creamy soap in a jar",
+        "line": "A rich soap you scoop from the jar.",
+        "use": "Take a small amount, lather on wet skin, massage, then rinse with clean water."
+      }
+    },
+    {
+      "slug": "black-soap",
+      "code": "PRD-004",
+      "name": "Black Soap",
+      "size": "300 ml",
+      "price": 14000,
+      "category": "bain",
+      "shape": "jar",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Savon noir en pot",
+        "line": "Le savon noir, prêt à l’emploi.",
+        "use": "Faites mousser une petite quantité entre vos mains mouillées, massez le corps, évitez les yeux, puis rincez."
+      },
+      "en": {
+        "kind": "Black soap in a jar",
+        "line": "Black soap, ready to use.",
+        "use": "Lather a small amount between wet hands, massage over the body, avoid the eyes, then rinse."
+      }
+    },
+    {
+      "slug": "knuckle-cleanser",
+      "code": "PRD-005",
+      "name": "Knuckle Cleanser",
+      "size": "30 ml",
+      "price": 10000,
+      "category": "cible",
+      "shape": "dropper",
+      "image": "/media/produits/knuckle-cleanser.webp",
+      "available": true,
+      "fr": {
+        "kind": "Soin des jointures",
+        "line": "Un compte-gouttes pour les mains, les coudes et les genoux.",
+        "use": "Appliquez quelques gouttes sur les jointures propres et sèches, uniquement sur la zone voulue. Lavez-vous les mains ensuite."
+      },
+      "en": {
+        "kind": "Knuckle care",
+        "line": "A dropper for hands, elbows and knees.",
+        "use": "Apply a few drops to clean, dry knuckles, only on the area you want. Wash your hands afterwards."
+      }
+    },
+    {
+      "slug": "face-cream",
+      "code": "PRD-006",
+      "name": "Face Cream",
+      "size": "250 ml",
+      "price": 25000,
+      "category": "visage",
+      "shape": "jar",
+      "image": "/media/produits/face-cream.webp",
+      "available": true,
+      "fr": {
+        "kind": "Crème visage",
+        "line": "La crème du matin et du soir, en grand pot.",
+        "use": "Appliquez une petite quantité sur le visage et le cou propres, en gestes doux vers le haut."
+      },
+      "en": {
+        "kind": "Face cream",
+        "line": "Your morning and evening cream, in a generous jar.",
+        "use": "Apply a small amount to a clean face and neck, with gentle upward strokes."
+      }
+    },
+    {
+      "slug": "body-moisturizer",
+      "code": "PRD-007",
+      "name": "Body Moisturizer",
+      "size": "500 ml",
+      "price": 30000,
+      "category": "corps",
+      "shape": "pump",
+      "image": "/media/produits/body-moisturizer.webp",
+      "available": true,
+      "fr": {
+        "kind": "Hydratant corporel",
+        "line": "Le grand flacon pour les peaux qui tirent.",
+        "use": "Appliquez sur tout le corps après le bain. Insistez sur les jambes, les coudes et les pieds."
+      },
+      "en": {
+        "kind": "Body moisturizer",
+        "line": "The large bottle for skin that feels tight.",
+        "use": "Apply all over after your bath. Take extra care of legs, elbows and feet."
+      }
+    },
+    {
+      "slug": "medicated-body-moisturizer",
+      "code": "PRD-008",
+      "name": "Medicated Body Moisturizer",
+      "size": "500 ml",
+      "price": 35000,
+      "category": "corps",
+      "shape": "pump",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Hydratant corporel « Medicated »",
+        "line": "La version « Medicated » de notre hydratant.",
+        "use": "Demandez conseil à Terclaire avant la première utilisation. Appliquez sur peau propre et sèche."
+      },
+      "en": {
+        "kind": "“Medicated” body moisturizer",
+        "line": "The “Medicated” version of our moisturizer.",
+        "use": "Ask Terclaire for advice before first use. Apply to clean, dry skin."
+      }
+    },
+    {
+      "slug": "shower-gel",
+      "code": "PRD-009",
+      "name": "Shower Gel",
+      "size": "500 ml",
+      "price": 10000,
+      "category": "bain",
+      "shape": "pump",
+      "image": "/media/produits/shower-gel.webp",
+      "available": true,
+      "fr": {
+        "kind": "Gel douche",
+        "line": "Le premier geste de la journée.",
+        "use": "Versez sur une éponge ou dans la main, faites mousser, puis rincez."
+      },
+      "en": {
+        "kind": "Shower gel",
+        "line": "The first step of the day.",
+        "use": "Pour onto a sponge or into your hand, lather, then rinse."
+      }
+    },
+    {
+      "slug": "medicated-shower-gel",
+      "code": "PRD-010",
+      "name": "Medicated Shower Gel",
+      "size": "500 ml",
+      "price": 15000,
+      "category": "bain",
+      "shape": "pump",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Gel douche « Medicated »",
+        "line": "La version « Medicated » de notre gel douche.",
+        "use": "Demandez conseil à Terclaire avant la première utilisation. Faites mousser, puis rincez avec soin."
+      },
+      "en": {
+        "kind": "“Medicated” shower gel",
+        "line": "The “Medicated” version of our shower gel.",
+        "use": "Ask Terclaire for advice before first use. Lather, then rinse thoroughly."
+      }
+    },
+    {
+      "slug": "body-butter",
+      "code": "PRD-011",
+      "name": "Body Butter",
+      "size": "250 ml",
+      "price": 15000,
+      "category": "corps",
+      "shape": "jar",
+      "image": "/media/produits/body-butter.webp",
+      "available": true,
+      "fr": {
+        "kind": "Beurre corporel",
+        "line": "Une texture riche pour les zones sèches.",
+        "use": "Réchauffez une noisette entre vos mains, puis massez les coudes, les genoux, les talons ou tout le corps."
+      },
+      "en": {
+        "kind": "Body butter",
+        "line": "A rich texture for dry areas.",
+        "use": "Warm a small amount between your hands, then massage into elbows, knees, heels or the whole body."
+      }
+    },
+    {
+      "slug": "body-lotion-caramel-skin",
+      "code": "PRD-012",
+      "name": "Body Lotion Caramel Skin",
+      "size": "500 ml",
+      "price": 25000,
+      "category": "corps",
+      "shape": "pump",
+      "image": "/media/produits/caramel-skin.webp",
+      "available": true,
+      "fr": {
+        "kind": "Lait corporel, gamme Caramel Skin",
+        "line": "Le lait de la gamme Caramel Skin.",
+        "use": "Étalez sur peau propre après la douche. En journée, protégez votre peau du soleil."
+      },
+      "en": {
+        "kind": "Body lotion, Caramel Skin line",
+        "line": "The lotion of the Caramel Skin line.",
+        "use": "Spread on clean skin after the shower. During the day, protect your skin from the sun."
+      }
+    },
+    {
+      "slug": "body-lotion-glow-white",
+      "code": "PRD-013",
+      "name": "Body Lotion Glow White",
+      "size": "500 ml",
+      "price": 30000,
+      "category": "corps",
+      "shape": "pump",
+      "image": "/media/produits/glow-white.webp",
+      "available": true,
+      "fr": {
+        "kind": "Lait corporel, gamme Glow White",
+        "line": "Le lait de la gamme Glow White.",
+        "use": "Étalez sur peau propre après la douche. En journée, protégez votre peau du soleil."
+      },
+      "en": {
+        "kind": "Body lotion, Glow White line",
+        "line": "The lotion of the Glow White line.",
+        "use": "Spread on clean skin after the shower. During the day, protect your skin from the sun."
+      }
+    },
+    {
+      "slug": "body-lotion-extra-white",
+      "code": "PRD-014",
+      "name": "Body Lotion Extra White",
+      "size": "500 ml",
+      "price": 38000,
+      "category": "corps",
+      "shape": "bottle",
+      "image": "/media/produits/extra-white.webp",
+      "available": true,
+      "fr": {
+        "kind": "Lait corporel, gamme Extra White",
+        "line": "Le lait de la gamme Extra White.",
+        "use": "Étalez sur peau propre après la douche. En journée, protégez votre peau du soleil."
+      },
+      "en": {
+        "kind": "Body lotion, Extra White line",
+        "line": "The lotion of the Extra White line.",
+        "use": "Spread on clean skin after the shower. During the day, protect your skin from the sun."
+      }
+    },
+    {
+      "slug": "face-healing-balm",
+      "code": "PRD-015",
+      "name": "Face Healing Balm",
+      "size": "100 ml",
+      "price": 20000,
+      "category": "visage",
+      "shape": "jar",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Baume visage",
+        "line": "Un baume à appliquer en petite quantité.",
+        "use": "Appliquez une fine couche sur peau propre, le soir. N’utilisez pas sur une plaie ouverte."
+      },
+      "en": {
+        "kind": "Face balm",
+        "line": "A balm to apply in small amounts.",
+        "use": "Apply a thin layer to clean skin in the evening. Do not use on an open wound."
+      }
+    },
+    {
+      "slug": "glow-oil",
+      "code": "PRD-016",
+      "name": "Glow Oil",
+      "size": "300 ml",
+      "price": 17000,
+      "category": "corps",
+      "shape": "bottle",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Huile corporelle",
+        "line": "L’huile qui fait briller la peau.",
+        "use": "Appliquez sur peau encore humide, ou mélangez quelques gouttes à votre lait corporel."
+      },
+      "en": {
+        "kind": "Body oil",
+        "line": "The oil that gives skin its shine.",
+        "use": "Apply to damp skin, or mix a few drops into your body lotion."
+      }
+    },
+    {
+      "slug": "heal-foot-balm",
+      "code": "PRD-017",
+      "name": "Heal Foot Balm",
+      "size": "100 ml",
+      "price": 17000,
+      "category": "cible",
+      "shape": "jar",
+      "image": "",
+      "available": true,
+      "fr": {
+        "kind": "Baume pour les pieds",
+        "line": "Le soin des talons, avant de dormir.",
+        "use": "Massez les pieds propres et secs, en insistant sur les talons. Enfilez des chaussettes en coton pour la nuit."
+      },
+      "en": {
+        "kind": "Foot balm",
+        "line": "Care for your heels before bed.",
+        "use": "Massage into clean, dry feet, focusing on the heels. Wear cotton socks overnight."
+      }
+    }
+  ]
+}

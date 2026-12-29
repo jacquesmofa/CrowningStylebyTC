@@ -1,0 +1,32 @@
+{
+  "name": "CrowningStylebyTC",
+  "line": "T-Flawless Skincare",
+  "owner": "Ndoye Terclaire",
+  "url": "https://crowningstylebytc.com",
+  "contact": {
+    "email": "nterclaire@gmail.com",
+    "phone": "+237 694 33 98 26",
+    "whatsapp": "237694339826"
+  },
+  "socials": [],
+  "forms": {
+    "web3formsKey": ""
+  },
+  "payments": {
+    "endpoint": ""
+  },
+  "cities": [
+    "Douala",
+    "Yaoundé",
+    "Bamenda",
+    "Bafoussam",
+    "Buea",
+    "Limbe",
+    "Kribi",
+    "Garoua",
+    "Maroua",
+    "Ngaoundéré",
+    "Bertoua",
+    "Ebolowa"
+  ]
+}

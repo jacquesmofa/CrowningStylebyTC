@@ -1,0 +1,7 @@
+{
+  // npx wrangler deploy -c server/wrangler.jsonc   (see docs/PAIEMENTS.md)
+  "name": "crowningstyle-payments",
+  "main": "payments-worker.js",
+  "compatibility_date": "2026-12-01",
+  "vars": { "SITE_ORIGIN": "https://crowningstylebytc.com,https://jacquesmofa.github.io", "FAPSHI_URL": "https://live.fapshi.com" }
+}

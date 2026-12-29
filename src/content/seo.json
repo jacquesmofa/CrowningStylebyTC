@@ -1,0 +1,734 @@
+{
+ "site": {
+  "name": "CrowningStylebyTC",
+  "short": "CrowningStylebyTC",
+  "url": "https://crowningstylebytc.com",
+  "description": "Parfums, brumes et 17 soins T-Flawless choisis par Ndoye Terclaire. Commandez en ligne, payez par MTN Mobile Money, Orange Money ou à la livraison.",
+  "image": "https://crowningstylebytc.com/social/home-fr.jpg",
+  "imageAlt": "Crowning Style by TC",
+  "locale": "fr_CM",
+  "localeAlternate": "en_US"
+ },
+ "pages": [
+  {
+   "path": "/",
+   "title": "CrowningStylebyTC | Parfums et soins T-Flawless, Cameroun",
+   "description": "Parfums, brumes et 17 soins T-Flawless choisis par Ndoye Terclaire. Commandez en ligne, payez par MTN Mobile Money, Orange Money ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/home-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en"
+   }
+  },
+  {
+   "path": "/en",
+   "title": "Crowning Style by TC: fragrance and T-Flawless skincare",
+   "description": "Perfumes, body mists and 17 T-Flawless skincare products chosen by Ndoye Terclaire. Order online, pay with MTN Mobile Money, Orange Money or on delivery.",
+   "image": "https://crowningstylebytc.com/social/home-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/"
+   }
+  },
+  {
+   "path": "/soins",
+   "title": "Soins T-Flawless : 17 produits et leurs prix",
+   "description": "Laits, beurre, gels douche, savons, crème et sérum visage T-Flawless, avec leur prix en francs CFA. Commande en ligne, livraison au Cameroun.",
+   "image": "https://crowningstylebytc.com/social/shop-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare"
+   }
+  },
+  {
+   "path": "/en/skincare",
+   "title": "T-Flawless skincare: 17 products and prices",
+   "description": "T-Flawless lotions, body butter, shower gels, soaps, face cream and serum, priced in CFA francs. Order online, delivery in Cameroon.",
+   "image": "https://crowningstylebytc.com/social/shop-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins"
+   }
+  },
+  {
+   "path": "/parfums",
+   "title": "Parfums, brumes, roll-ons et huiles | CrowningStylebyTC",
+   "description": "Répondez à trois questions et recevez sur WhatsApp des parfums choisis pour vous : parfums, brumes corporelles, roll-ons et huiles parfumées.",
+   "image": "https://crowningstylebytc.com/social/fragrance-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/fragrance"
+   }
+  },
+  {
+   "path": "/en/fragrance",
+   "title": "Perfumes, mists, roll-ons and oils | CrowningStylebyTC",
+   "description": "Answer three questions and receive scents chosen for you on WhatsApp: perfumes, body mists, roll-ons and perfume oils.",
+   "image": "https://crowningstylebytc.com/social/fragrance-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/parfums"
+   }
+  },
+  {
+   "path": "/rituels",
+   "title": "Composez votre rituel de soin | T-Flawless",
+   "description": "Laver, hydrater, cibler : choisissez vos trois gestes T-Flawless, voyez le total en francs CFA et ajoutez votre rituel au panier en une fois.",
+   "image": "https://crowningstylebytc.com/social/ritual-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/rituals"
+   }
+  },
+  {
+   "path": "/en/rituals",
+   "title": "Build your skincare ritual | T-Flawless",
+   "description": "Wash, moisturize, target: choose your three T-Flawless steps, see the total in CFA francs and add your ritual to the basket at once.",
+   "image": "https://crowningstylebytc.com/social/ritual-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/rituels"
+   }
+  },
+  {
+   "path": "/notre-histoire",
+   "title": "L’histoire de Ndoye Terclaire | CrowningStylebyTC",
+   "description": "De l’amour du parfum à la naissance de T-Flawless : Ndoye Terclaire raconte Bamenda, l’accident de 2026 et le chemin vers la confiance retrouvée.",
+   "image": "https://crowningstylebytc.com/social/story-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/our-story"
+   }
+  },
+  {
+   "path": "/en/our-story",
+   "title": "The story of Ndoye Terclaire | CrowningStylebyTC",
+   "description": "From a love of perfume to the birth of T-Flawless: Ndoye Terclaire on Bamenda, the 2026 accident and finding her confidence again.",
+   "image": "https://crowningstylebytc.com/social/story-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/notre-histoire"
+   }
+  },
+  {
+   "path": "/livraison-paiement",
+   "title": "Livraison et paiement MTN, Orange | CrowningStylebyTC",
+   "description": "Payez par MTN Mobile Money, Orange Money ou en espèces à la livraison. Les frais et le délai sont confirmés avec vous avant de payer.",
+   "image": "https://crowningstylebytc.com/social/delivery-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/delivery-payment"
+   }
+  },
+  {
+   "path": "/en/delivery-payment",
+   "title": "Delivery and MTN, Orange payment | CrowningStylebyTC",
+   "description": "Pay with MTN Mobile Money, Orange Money or cash on delivery. The delivery fee and time are confirmed with you before you pay.",
+   "image": "https://crowningstylebytc.com/social/delivery-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/livraison-paiement"
+   }
+  },
+  {
+   "path": "/contact",
+   "title": "Contact et conseils | CrowningStylebyTC",
+   "description": "Une question sur un soin, un parfum ou une commande ? Écrivez à Terclaire sur WhatsApp au +237 694 33 98 26 ou par e-mail.",
+   "image": "https://crowningstylebytc.com/social/contact-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/contact"
+   }
+  },
+  {
+   "path": "/en/contact",
+   "title": "Contact and advice | CrowningStylebyTC",
+   "description": "A question about a product, a scent or an order? Message Terclaire on WhatsApp at +237 694 33 98 26 or by email.",
+   "image": "https://crowningstylebytc.com/social/contact-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/contact"
+   }
+  },
+  {
+   "path": "/confidentialite",
+   "title": "Confidentialité | CrowningStylebyTC",
+   "description": "Quelles informations CrowningStylebyTC reçoit quand vous commandez, à quoi elles servent et comment demander leur suppression.",
+   "image": "https://crowningstylebytc.com/social/home-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/privacy"
+   }
+  },
+  {
+   "path": "/en/privacy",
+   "title": "Privacy | CrowningStylebyTC",
+   "description": "What information CrowningStylebyTC receives when you order, what it is used for and how to ask for its deletion.",
+   "image": "https://crowningstylebytc.com/social/home-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/confidentialite"
+   }
+  },
+  {
+   "path": "/commande",
+   "title": "Votre commande | CrowningStylebyTC",
+   "description": "Finalisez votre commande CrowningStylebyTC.",
+   "image": "https://crowningstylebytc.com/social/home-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/checkout"
+   },
+   "noindex": true
+  },
+  {
+   "path": "/en/checkout",
+   "title": "Your order | CrowningStylebyTC",
+   "description": "Complete your CrowningStylebyTC order.",
+   "image": "https://crowningstylebytc.com/social/home-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/commande"
+   },
+   "noindex": true
+  },
+  {
+   "path": "/merci",
+   "title": "Merci | CrowningStylebyTC",
+   "description": "Votre commande est prête.",
+   "image": "https://crowningstylebytc.com/social/home-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/thank-you"
+   },
+   "noindex": true
+  },
+  {
+   "path": "/en/thank-you",
+   "title": "Thank you | CrowningStylebyTC",
+   "description": "Your order is ready.",
+   "image": "https://crowningstylebytc.com/social/home-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/merci"
+   },
+   "noindex": true
+  },
+  {
+   "path": "/soins/body-lotion",
+   "title": "Body Lotion 500 ml, 28 000 FCFA | T-Flawless",
+   "description": "Lait corporel T-Flawless, 500 ml, 28 000 FCFA. Le lait de tous les jours, pour tout le corps. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/body-lotion"
+   },
+   "type": "product",
+   "product": "body-lotion"
+  },
+  {
+   "path": "/en/skincare/body-lotion",
+   "title": "Body Lotion 500 ml, 28 000 FCFA | T-Flawless",
+   "description": "Body lotion by T-Flawless, 500 ml, 28 000 FCFA. The everyday lotion, for the whole body. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/body-lotion"
+   },
+   "type": "product",
+   "product": "body-lotion"
+  },
+  {
+   "path": "/soins/face-serum",
+   "title": "Face Serum 50 ml, 12 000 FCFA | T-Flawless",
+   "description": "Sérum visage T-Flawless, 50 ml, 12 000 FCFA. Quelques gouttes avant la crème. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-face-serum.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/face-serum"
+   },
+   "type": "product",
+   "product": "face-serum"
+  },
+  {
+   "path": "/en/skincare/face-serum",
+   "title": "Face Serum 50 ml, 12 000 FCFA | T-Flawless",
+   "description": "Face serum by T-Flawless, 50 ml, 12 000 FCFA. A few drops before your cream. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-face-serum.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/face-serum"
+   },
+   "type": "product",
+   "product": "face-serum"
+  },
+  {
+   "path": "/soins/molato-soap",
+   "title": "Molato Soap 300 ml, 13 000 FCFA | T-Flawless",
+   "description": "Savon crémeux en pot T-Flawless, 300 ml, 13 000 FCFA. Un savon riche, à prélever dans le pot. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-molato-soap.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/molato-soap"
+   },
+   "type": "product",
+   "product": "molato-soap"
+  },
+  {
+   "path": "/en/skincare/molato-soap",
+   "title": "Molato Soap 300 ml, 13 000 FCFA | T-Flawless",
+   "description": "Creamy soap in a jar by T-Flawless, 300 ml, 13 000 FCFA. A rich soap you scoop from the jar. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-molato-soap.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/molato-soap"
+   },
+   "type": "product",
+   "product": "molato-soap"
+  },
+  {
+   "path": "/soins/black-soap",
+   "title": "Black Soap 300 ml, 14 000 FCFA | T-Flawless",
+   "description": "Savon noir en pot T-Flawless, 300 ml, 14 000 FCFA. Le savon noir, prêt à l’emploi. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-black-soap.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/black-soap"
+   },
+   "type": "product",
+   "product": "black-soap"
+  },
+  {
+   "path": "/en/skincare/black-soap",
+   "title": "Black Soap 300 ml, 14 000 FCFA | T-Flawless",
+   "description": "Black soap in a jar by T-Flawless, 300 ml, 14 000 FCFA. Black soap, ready to use. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-black-soap.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/black-soap"
+   },
+   "type": "product",
+   "product": "black-soap"
+  },
+  {
+   "path": "/soins/knuckle-cleanser",
+   "title": "Knuckle Cleanser 30 ml, 10 000 FCFA | T-Flawless",
+   "description": "Soin des jointures T-Flawless, 30 ml, 10 000 FCFA. Un compte-gouttes pour les mains, les coudes et les genoux. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-knuckle-cleanser.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/knuckle-cleanser"
+   },
+   "type": "product",
+   "product": "knuckle-cleanser"
+  },
+  {
+   "path": "/en/skincare/knuckle-cleanser",
+   "title": "Knuckle Cleanser 30 ml, 10 000 FCFA | T-Flawless",
+   "description": "Knuckle care by T-Flawless, 30 ml, 10 000 FCFA. A dropper for hands, elbows and knees. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-knuckle-cleanser.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/knuckle-cleanser"
+   },
+   "type": "product",
+   "product": "knuckle-cleanser"
+  },
+  {
+   "path": "/soins/face-cream",
+   "title": "Face Cream 250 ml, 25 000 FCFA | T-Flawless",
+   "description": "Crème visage T-Flawless, 250 ml, 25 000 FCFA. La crème du matin et du soir, en grand pot. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-face-cream.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/face-cream"
+   },
+   "type": "product",
+   "product": "face-cream"
+  },
+  {
+   "path": "/en/skincare/face-cream",
+   "title": "Face Cream 250 ml, 25 000 FCFA | T-Flawless",
+   "description": "Face cream by T-Flawless, 250 ml, 25 000 FCFA. Your morning and evening cream, in a generous jar. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-face-cream.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/face-cream"
+   },
+   "type": "product",
+   "product": "face-cream"
+  },
+  {
+   "path": "/soins/body-moisturizer",
+   "title": "Body Moisturizer 500 ml, 30 000 FCFA | T-Flawless",
+   "description": "Hydratant corporel T-Flawless, 500 ml, 30 000 FCFA. Le grand flacon pour les peaux qui tirent. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-body-moisturizer.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/body-moisturizer"
+   },
+   "type": "product",
+   "product": "body-moisturizer"
+  },
+  {
+   "path": "/en/skincare/body-moisturizer",
+   "title": "Body Moisturizer 500 ml, 30 000 FCFA | T-Flawless",
+   "description": "Body moisturizer by T-Flawless, 500 ml, 30 000 FCFA. The large bottle for skin that feels tight. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-body-moisturizer.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/body-moisturizer"
+   },
+   "type": "product",
+   "product": "body-moisturizer"
+  },
+  {
+   "path": "/soins/medicated-body-moisturizer",
+   "title": "Medicated Body Moisturizer 500 ml, 35 000 FCFA | T-Flawless",
+   "description": "Hydratant corporel « Medicated » T-Flawless, 500 ml, 35 000 FCFA. La version « Medicated » de notre hydratant. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-medicated-body-moisturizer.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/medicated-body-moisturizer"
+   },
+   "type": "product",
+   "product": "medicated-body-moisturizer"
+  },
+  {
+   "path": "/en/skincare/medicated-body-moisturizer",
+   "title": "Medicated Body Moisturizer 500 ml, 35 000 FCFA | T-Flawless",
+   "description": "“Medicated” body moisturizer by T-Flawless, 500 ml, 35 000 FCFA. The “Medicated” version of our moisturizer. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-medicated-body-moisturizer.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/medicated-body-moisturizer"
+   },
+   "type": "product",
+   "product": "medicated-body-moisturizer"
+  },
+  {
+   "path": "/soins/shower-gel",
+   "title": "Shower Gel 500 ml, 10 000 FCFA | T-Flawless",
+   "description": "Gel douche T-Flawless, 500 ml, 10 000 FCFA. Le premier geste de la journée. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-shower-gel.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/shower-gel"
+   },
+   "type": "product",
+   "product": "shower-gel"
+  },
+  {
+   "path": "/en/skincare/shower-gel",
+   "title": "Shower Gel 500 ml, 10 000 FCFA | T-Flawless",
+   "description": "Shower gel by T-Flawless, 500 ml, 10 000 FCFA. The first step of the day. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-shower-gel.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/shower-gel"
+   },
+   "type": "product",
+   "product": "shower-gel"
+  },
+  {
+   "path": "/soins/medicated-shower-gel",
+   "title": "Medicated Shower Gel 500 ml, 15 000 FCFA | T-Flawless",
+   "description": "Gel douche « Medicated » T-Flawless, 500 ml, 15 000 FCFA. La version « Medicated » de notre gel douche. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-medicated-shower-gel.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/medicated-shower-gel"
+   },
+   "type": "product",
+   "product": "medicated-shower-gel"
+  },
+  {
+   "path": "/en/skincare/medicated-shower-gel",
+   "title": "Medicated Shower Gel 500 ml, 15 000 FCFA | T-Flawless",
+   "description": "“Medicated” shower gel by T-Flawless, 500 ml, 15 000 FCFA. The “Medicated” version of our shower gel. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-medicated-shower-gel.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/medicated-shower-gel"
+   },
+   "type": "product",
+   "product": "medicated-shower-gel"
+  },
+  {
+   "path": "/soins/body-butter",
+   "title": "Body Butter 250 ml, 15 000 FCFA | T-Flawless",
+   "description": "Beurre corporel T-Flawless, 250 ml, 15 000 FCFA. Une texture riche pour les zones sèches. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-body-butter.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/body-butter"
+   },
+   "type": "product",
+   "product": "body-butter"
+  },
+  {
+   "path": "/en/skincare/body-butter",
+   "title": "Body Butter 250 ml, 15 000 FCFA | T-Flawless",
+   "description": "Body butter by T-Flawless, 250 ml, 15 000 FCFA. A rich texture for dry areas. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-body-butter.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/body-butter"
+   },
+   "type": "product",
+   "product": "body-butter"
+  },
+  {
+   "path": "/soins/body-lotion-caramel-skin",
+   "title": "Body Lotion Caramel Skin 500 ml, 25 000 FCFA | T-Flawless",
+   "description": "Lait corporel, gamme Caramel Skin T-Flawless, 500 ml, 25 000 FCFA. Le lait de la gamme Caramel Skin. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion-caramel-skin.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/body-lotion-caramel-skin"
+   },
+   "type": "product",
+   "product": "body-lotion-caramel-skin"
+  },
+  {
+   "path": "/en/skincare/body-lotion-caramel-skin",
+   "title": "Body Lotion Caramel Skin 500 ml, 25 000 FCFA | T-Flawless",
+   "description": "Body lotion, Caramel Skin line by T-Flawless, 500 ml, 25 000 FCFA. The lotion of the Caramel Skin line. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion-caramel-skin.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/body-lotion-caramel-skin"
+   },
+   "type": "product",
+   "product": "body-lotion-caramel-skin"
+  },
+  {
+   "path": "/soins/body-lotion-glow-white",
+   "title": "Body Lotion Glow White 500 ml, 30 000 FCFA | T-Flawless",
+   "description": "Lait corporel, gamme Glow White T-Flawless, 500 ml, 30 000 FCFA. Le lait de la gamme Glow White. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion-glow-white.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/body-lotion-glow-white"
+   },
+   "type": "product",
+   "product": "body-lotion-glow-white"
+  },
+  {
+   "path": "/en/skincare/body-lotion-glow-white",
+   "title": "Body Lotion Glow White 500 ml, 30 000 FCFA | T-Flawless",
+   "description": "Body lotion, Glow White line by T-Flawless, 500 ml, 30 000 FCFA. The lotion of the Glow White line. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion-glow-white.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/body-lotion-glow-white"
+   },
+   "type": "product",
+   "product": "body-lotion-glow-white"
+  },
+  {
+   "path": "/soins/body-lotion-extra-white",
+   "title": "Body Lotion Extra White 500 ml, 38 000 FCFA | T-Flawless",
+   "description": "Lait corporel, gamme Extra White T-Flawless, 500 ml, 38 000 FCFA. Le lait de la gamme Extra White. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion-extra-white.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/body-lotion-extra-white"
+   },
+   "type": "product",
+   "product": "body-lotion-extra-white"
+  },
+  {
+   "path": "/en/skincare/body-lotion-extra-white",
+   "title": "Body Lotion Extra White 500 ml, 38 000 FCFA | T-Flawless",
+   "description": "Body lotion, Extra White line by T-Flawless, 500 ml, 38 000 FCFA. The lotion of the Extra White line. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-body-lotion-extra-white.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/body-lotion-extra-white"
+   },
+   "type": "product",
+   "product": "body-lotion-extra-white"
+  },
+  {
+   "path": "/soins/face-healing-balm",
+   "title": "Face Healing Balm 100 ml, 20 000 FCFA | T-Flawless",
+   "description": "Baume visage T-Flawless, 100 ml, 20 000 FCFA. Un baume à appliquer en petite quantité. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-face-healing-balm.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/face-healing-balm"
+   },
+   "type": "product",
+   "product": "face-healing-balm"
+  },
+  {
+   "path": "/en/skincare/face-healing-balm",
+   "title": "Face Healing Balm 100 ml, 20 000 FCFA | T-Flawless",
+   "description": "Face balm by T-Flawless, 100 ml, 20 000 FCFA. A balm to apply in small amounts. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-face-healing-balm.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/face-healing-balm"
+   },
+   "type": "product",
+   "product": "face-healing-balm"
+  },
+  {
+   "path": "/soins/glow-oil",
+   "title": "Glow Oil 300 ml, 17 000 FCFA | T-Flawless",
+   "description": "Huile corporelle T-Flawless, 300 ml, 17 000 FCFA. L’huile qui fait briller la peau. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-glow-oil.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/glow-oil"
+   },
+   "type": "product",
+   "product": "glow-oil"
+  },
+  {
+   "path": "/en/skincare/glow-oil",
+   "title": "Glow Oil 300 ml, 17 000 FCFA | T-Flawless",
+   "description": "Body oil by T-Flawless, 300 ml, 17 000 FCFA. The oil that gives skin its shine. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-glow-oil.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/glow-oil"
+   },
+   "type": "product",
+   "product": "glow-oil"
+  },
+  {
+   "path": "/soins/heal-foot-balm",
+   "title": "Heal Foot Balm 100 ml, 17 000 FCFA | T-Flawless",
+   "description": "Baume pour les pieds T-Flawless, 100 ml, 17 000 FCFA. Le soin des talons, avant de dormir. Paiement MTN, Orange ou à la livraison.",
+   "image": "https://crowningstylebytc.com/social/p-heal-foot-balm.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/skincare/heal-foot-balm"
+   },
+   "type": "product",
+   "product": "heal-foot-balm"
+  },
+  {
+   "path": "/en/skincare/heal-foot-balm",
+   "title": "Heal Foot Balm 100 ml, 17 000 FCFA | T-Flawless",
+   "description": "Foot balm by T-Flawless, 100 ml, 17 000 FCFA. Care for your heels before bed. Pay with MTN, Orange or on delivery.",
+   "image": "https://crowningstylebytc.com/social/p-heal-foot-balm.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/soins/heal-foot-balm"
+   },
+   "type": "product",
+   "product": "heal-foot-balm"
+  }
+ ]
+}

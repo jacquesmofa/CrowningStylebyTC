@@ -1,0 +1,24 @@
+# Pages CMS (app.pagescms.org): change prices, products and contacts without touching code.
+media: { input: public/media/produits, output: /media/produits }
+content:
+  - name: products
+    label: Produits et prix
+    type: file
+    path: src/content/products.json
+    fields:
+      - name: products
+        label: Produits
+        type: object
+        list: { collapsible: { summary: "{fields.name}" } }
+        fields:
+          - { name: name, label: Nom, type: string, required: true }
+          - { name: slug, label: Adresse (ne pas changer), type: string, required: true }
+          - { name: code, label: Référence, type: string }
+          - { name: size, label: Contenance, type: string }
+          - { name: price, label: Prix en FCFA, type: number, required: true }
+          - { name: category, label: Rayon, type: select, options: { values: [bain, corps, visage, cible] } }
+          - { name: shape, label: Forme du flacon, type: select, options: { values: [pump, bottle, jar, dropper] } }
+          - { name: image, label: Photo détourée (webp), type: image }
+          - { name: available, label: En stock, type: boolean }
+          - { name: fr, label: Français, type: object, fields: [{ name: kind, label: Type, type: string }, { name: line, label: Phrase, type: string }, { name: use, label: Utilisation, type: text }] }
+          - { name: en, label: Anglais, type: object, fields: [{ name: kind, label: Type, type: string }, { name: line, label: Phrase, type: string }, { name: use, label: Utilisation, type: text }] }
