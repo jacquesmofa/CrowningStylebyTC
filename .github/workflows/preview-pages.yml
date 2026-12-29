@@ -31,6 +31,7 @@ jobs:
       - name: Build under /<repo>/
         env:
           BASE_PATH: /${{ github.event.repository.name }}/
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
         run: npm run build
       - name: Preview only (hidden from search engines, page fallback for GitHub Pages)
         run: |

@@ -4,6 +4,8 @@ import fs from 'node:fs';
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`../src/content/${f}`, import.meta.url)));
 const { products } = read('products.json');
 const site = read('site.json');
+// The free preview has its own address (SITE_URL in the workflow): share pictures must point where the site really is.
+if (process.env.SITE_URL) site.url = process.env.SITE_URL.replace(/\/+$/, '');
 const money = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' FCFA';
 const P = [
   ['/', '/en', 'CrowningStylebyTC | Parfums et soins T-Flawless, Cameroun', 'Crowning Style by TC: fragrance and T-Flawless skincare', 'Parfums, brumes et 17 soins T-Flawless choisis par Ndoye Terclaire. Commandez en ligne, payez par MTN Mobile Money, Orange Money ou à la livraison.', 'Perfumes, body mists and 17 T-Flawless skincare products chosen by Ndoye Terclaire. Order online, pay with MTN Mobile Money, Orange Money or on delivery.', 'home'],

@@ -54,6 +54,7 @@ const put = (f, b) => fs.writeFileSync(path.join(root, 'public', f), b);
 put('apple-touch-icon.png', await icon(180, 0.14, '#17100F'));
 put('icon-192.png', await icon(192, 0.16, '#17100F'));
 put('icon-512.png', await icon(512, 0.16, '#17100F'));
+put('icon-maskable-512.png', await icon(512, 0.25, '#17100F'));
 const small = await Promise.resolve(icon(32, 0.03, '#17100F'));
 const head = Buffer.alloc(22);
 head.writeUInt16LE(1, 2); head.writeUInt16LE(1, 4); head.writeUInt8(32, 6); head.writeUInt8(32, 7); head.writeUInt16LE(1, 10); head.writeUInt16LE(32, 12); head.writeUInt32LE(small.length, 14); head.writeUInt32LE(22, 18);

@@ -59,7 +59,8 @@ const abs = (u) => (u && !/^https?:\/\//.test(u) ? `${siteUrl}/${u.replace(/^\/+
 const urlFor = (p) => (p === '/' ? `${siteUrl}/` : `${siteUrl}/${p.replace(/^\/+|\/+$/g, '')}`);
 const imgType = (u) => (/\.png($|\?)|f_png/.test(u) ? 'image/png' : /\.webp($|\?)|f_webp/.test(u) ? 'image/webp' : 'image/jpeg');
 
-const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+const realUrl = JSON.parse(fs.readFileSync(path.join(root, 'src/content/site.json'), 'utf8')).url;
+const template = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8').replaceAll(realUrl, siteUrl);
 
 // Tags this script owns. Any copy already in index.html is removed so nothing is ever doubled.
 const OWNED = [
@@ -85,6 +86,15 @@ function productLd(page, url, image) {
   return `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
 }
 
+/** The path shown under a result in Google: Home > Skincare > Face Cream. */
+function breadcrumbLd(page) {
+  if (page.noindex || page.path === '/' || page.path === '/en') return [];
+  const name = (p) => p.product ? shop.find((x) => x.slug === p.product).name : p.title.split(/ \| | : |: /)[0];
+  const parent = page.product ? seo.pages.find((p) => p.path === page.path.replace(/\/[^/]+$/, '')) : null;
+  const items = [[page.lang === 'en' ? 'Home' : 'Accueil', urlFor(page.lang === 'en' ? '/en' : '/')], ...(parent ? [[name(parent), urlFor(parent.path)]] : []), [name(page), urlFor(page.path)]];
+  return [`<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([n, item], i) => ({ '@type': 'ListItem', position: i + 1, name: n, item })) }).replace(/</g, '\\u003c')}</script>`];
+}
+
 function headBlock(page) {
   const title = page.title || site.name;
   const description = page.description || site.description || '';
@@ -105,8 +115,8 @@ function headBlock(page) {
     `<meta property="og:url" content="${esc(url)}" />`,
     `<meta property="og:locale" content="${esc(page.locale || site.locale || 'en_CA')}" />`,
     // Bilingual sites: each page names its other-language twin (page.alternate = { lang, path }).
-    ...(page.alternate ? [`<link rel="alternate" hreflang="${esc(page.lang || 'fr')}" href="${esc(url)}" />`, `<link rel="alternate" hreflang="${esc(page.alternate.lang)}" href="${esc(urlFor(page.alternate.path))}" />`] : []),
-    ...(site.localeAlternate ? [].concat(site.localeAlternate).map((l) => `<meta property="og:locale:alternate" content="${esc(l)}" />`) : []),
+    ...(page.alternate ? [`<link rel="alternate" hreflang="${esc(page.lang || 'fr')}" href="${esc(url)}" />`, `<link rel="alternate" hreflang="${esc(page.alternate.lang)}" href="${esc(urlFor(page.alternate.path))}" />`, `<link rel="alternate" hreflang="x-default" href="${esc(urlFor(page.lang === 'en' ? page.alternate.path : page.path))}" />`] : []),
+    ...(site.localeAlternate ? [site.locale, ...[].concat(site.localeAlternate)].filter((l) => l !== (page.locale || site.locale)).map((l) => `<meta property="og:locale:alternate" content="${esc(l)}" />`) : []),
     ...(image ? [
       `<meta property="og:image" content="${esc(image)}" />`,
       `<meta property="og:image:secure_url" content="${esc(image)}" />`,
@@ -116,6 +126,7 @@ function headBlock(page) {
       `<meta property="og:image:alt" content="${esc(imageAlt)}" />`,
     ] : []),
     ...(page.product ? [productLd(page, url, image)] : []),
+    ...breadcrumbLd(page),
     `<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}" />`,
     site.twitter ? `<meta name="twitter:site" content="${esc(site.twitter)}" />` : '',
     `<meta name="twitter:title" content="${esc(title)}" />`,
