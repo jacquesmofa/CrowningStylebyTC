@@ -2,13 +2,14 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Advice from '../components/Advice';
 import CollectionList from '../components/CollectionList';
+import Family from '../components/Family';
 import Flacon from '../components/Flacons';
 import ProductArt from '../components/ProductArt';
 import Photo from '../components/Photo';
 import Stairs from '../components/Stairs';
 import { useCart } from '../lib/cart';
 import { money, useLang } from '../lib/i18n';
-import { PHOTOS } from '../lib/photos';
+import { photo } from '../lib/photos';
 import { asset, bySlug, small } from '../lib/shop';
 
 function Houses() {
@@ -99,9 +100,9 @@ function GalleryStairs() {
     <section className="overflow-hidden pt-20 lg:pt-28">
       <div className="wrap flex flex-wrap items-end justify-between gap-x-10 gap-y-5"><h2 className="h2 max-w-[11em]" data-reveal>{t.gallery.home}</h2><Link to={to('gallery')} className="link text-gold hover:text-silk">{t.gallery.cta}</Link></div>
       <Link to={to('gallery')} aria-label={t.gallery.cta} className="mt-12 grid grid-cols-2 items-end sm:grid-cols-4">
-        {[3, 4, 6, 1].map((k, i) => (
+        {['34524680', '9832103', '28656264', '33170460'].map((k, i) => (
           <span key={k} className={`group block overflow-hidden border-t-2 border-gold ${['h-[230px] sm:h-[250px] lg:h-[330px]', 'h-[290px] sm:h-[310px] lg:h-[410px]', 'h-[230px] sm:h-[370px] lg:h-[490px]', 'h-[290px] sm:h-[430px] lg:h-[570px]'][i]}`}>
-            <Photo p={PHOTOS[k]} sizes="(min-width:640px) 25vw, 50vw" className="h-full w-full object-cover object-[50%_25%] transition-transform duration-[1200ms] group-hover:scale-[1.04]" />
+            <Photo p={photo(k)} sizes="(min-width:640px) 25vw, 50vw" className="h-full w-full object-cover object-[50%_25%] transition-transform duration-[1200ms] group-hover:scale-[1.04]" />
           </span>
         ))}
       </Link>
@@ -119,6 +120,7 @@ export default function Home() {
         {t.home.facts.map((f, i) => <li key={i} className="border-b border-cocoa-line px-5 py-5 leading-snug text-haze sm:px-8 md:border-b-0 md:border-r md:py-7 md:last:border-r-0 lg:px-12">{f}</li>)}
       </ul>
       <Houses />
+      <Family />
       <section className="on-silk bg-silk text-wine">
         <div className="wrap py-20 lg:py-28">
           <div className="mb-11 flex flex-wrap items-baseline justify-between gap-x-10 gap-y-3">

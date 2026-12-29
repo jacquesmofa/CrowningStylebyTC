@@ -8,9 +8,9 @@ import ProductArt from './ProductArt';
 /** Lowest step first. h = product height, s = step height (desktop). */
 const STEPS = [
   { slug: 'molato-soap', h: 168, s: 176, bg: '#2B1C19' },
-  { slug: 'body-butter', h: 176, s: 232, bg: '#33211D' },
-  { slug: 'shower-gel', h: 262, s: 300, bg: '#3B2722' },
-  { slug: 'body-lotion', h: 282, s: 372, bg: '#442D27' },
+  { slug: 'face-serum', h: 206, s: 232, bg: '#33211D' },
+  { slug: 'glow-oil', h: 246, s: 300, bg: '#3B2722' },
+  { slug: 'body-lotion', h: 290, s: 372, bg: '#442D27' },
   { slug: 'face-cream', h: 196, s: 452, bg: '#4E342D' },
 ];
 

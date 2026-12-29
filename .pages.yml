@@ -19,6 +19,7 @@ content:
           - { name: category, label: Rayon, type: select, options: { values: [bain, corps, visage, cible] } }
           - { name: shape, label: Forme du flacon, type: select, options: { values: [pump, bottle, jar, dropper] } }
           - { name: image, label: Photo détourée (webp), type: image }
+          - { name: scene, label: Photo sur marbre (webp, 1200 x 1500), type: image }
           - { name: available, label: En stock, type: boolean }
           - { name: fr, label: Français, type: object, fields: [{ name: kind, label: Type, type: string }, { name: line, label: Phrase, type: string }, { name: use, label: Utilisation, type: text }] }
           - { name: en, label: Anglais, type: object, fields: [{ name: kind, label: Type, type: string }, { name: line, label: Phrase, type: string }, { name: use, label: Utilisation, type: text }] }

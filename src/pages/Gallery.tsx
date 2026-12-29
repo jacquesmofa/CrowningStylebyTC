@@ -1,41 +1,9 @@
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Photo from '../components/Photo';
+import Viewer from '../components/Viewer';
 import { useLang } from '../lib/i18n';
 import { PHOTOS } from '../lib/photos';
-
-const Arrow = ({ back }: { back?: boolean }) => <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d={back ? 'M15 4 7 12l8 8' : 'm9 4 8 8-8 8'} /></svg>;
-
-/** Full-screen viewer: arrows, swipe, Escape. The native dialog keeps the keyboard inside. */
-function Viewer({ start, onClose }: { start: number; onClose: () => void }) {
-  const { t } = useLang();
-  const g = t.gallery;
-  const ref = useRef<HTMLDialogElement>(null);
-  const touch = useRef(0);
-  const [i, setI] = useState(start);
-  const go = (d: number) => setI((v) => (v + d + PHOTOS.length) % PHOTOS.length);
-  useEffect(() => {
-    ref.current?.showModal();
-    document.documentElement.style.overflow = 'hidden';
-    return () => { document.documentElement.style.overflow = ''; };
-  }, []);
-  const b = 'absolute grid h-14 w-14 place-items-center border border-gold bg-night text-gold transition-colors hover:bg-gold hover:text-night';
-  return (
-    <dialog ref={ref} aria-label={g.title} onClose={onClose} onClick={(e) => e.target === e.currentTarget && ref.current?.close()}
-      onKeyDown={(e) => { if (e.key === 'ArrowRight') go(1); if (e.key === 'ArrowLeft') go(-1); }}
-      onTouchStart={(e) => { touch.current = e.touches[0].clientX; }}
-      onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - touch.current; if (Math.abs(d) > 45) go(d < 0 ? 1 : -1); }}
-      className="fade-in m-0 h-[100dvh] max-h-none w-screen max-w-none bg-night p-0 text-cream backdrop:bg-night">
-      <div className="pointer-events-none flex h-full items-center justify-center px-4 pb-24 pt-20 sm:px-24 sm:py-8">
-        <Photo key={i} p={PHOTOS[i]} eager sizes="92vw" className="fade-in pointer-events-auto h-full w-full object-contain" />
-      </div>
-      <button type="button" onClick={() => ref.current?.close()} aria-label={g.close} className={`${b} right-4 top-4`}><svg viewBox="0 0 24 24" className="h-6 w-6" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" /></svg></button>
-      <button type="button" onClick={() => go(-1)} aria-label={g.prev} className={`${b} bottom-4 left-4 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2`}><Arrow back /></button>
-      <button type="button" onClick={() => go(1)} aria-label={g.next} className={`${b} bottom-4 right-4 sm:bottom-auto sm:top-1/2 sm:-translate-y-1/2`}><Arrow /></button>
-      <p className="absolute bottom-8 left-1/2 m-0 -translate-x-1/2 text-haze sm:bottom-4 sm:left-8 sm:translate-x-0" aria-live="polite">{i + 1} / {PHOTOS.length}</p>
-    </dialog>
-  );
-}
 
 /** The gallery climbs like everything else here: each column starts one step higher than the last. */
 export default function Gallery() {
@@ -66,7 +34,7 @@ export default function Gallery() {
         {grid(4, 105, 'hidden gap-5 lg:flex')}
         <div className="mt-14 flex flex-wrap gap-3"><Link to={to('shop')} className="btn-gold">{t.nav.shop}</Link><Link to={to('fragrance')} className="btn-line">{t.nav.fragrance}</Link></div>
       </div>
-      {open !== null && <Viewer start={open} onClose={() => setOpen(null)} />}
+      {open !== null && <Viewer photos={PHOTOS} start={open} onClose={() => setOpen(null)} />}
     </>
   );
 }

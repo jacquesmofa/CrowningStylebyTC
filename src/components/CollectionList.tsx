@@ -5,6 +5,7 @@ import { fill, money, useLang } from '../lib/i18n';
 import { PRODUCTS, type Product } from '../lib/shop';
 import { Plus } from './Icons';
 import ProductArt from './ProductArt';
+import Scene from './Scene';
 
 /** The whole price list. With a mouse, the product you point at appears beside the pointer. */
 export default function CollectionList() {
@@ -14,7 +15,7 @@ export default function CollectionList() {
   const box = useRef<HTMLDivElement>(null);
   const move = (e: React.PointerEvent) => {
     if (e.pointerType !== 'mouse' || !box.current) return;
-    box.current.style.transform = `translate(${Math.min(e.clientX + 26, window.innerWidth - 210)}px, ${Math.min(Math.max(e.clientY - 150, 90), window.innerHeight - 290)}px)`;
+    box.current.style.transform = `translate(${Math.min(e.clientX + 26, window.innerWidth - 240)}px, ${Math.min(Math.max(e.clientY - 150, 90), window.innerHeight - 290)}px)`;
   };
   return (
     <div onPointerMove={move} onPointerLeave={() => setHover(null)}>
@@ -28,9 +29,9 @@ export default function CollectionList() {
           </li>
         ))}
       </ul>
-      <div ref={box} aria-hidden="true" className={`pointer-events-none fixed left-0 top-0 z-30 hidden h-[270px] w-[180px] items-end justify-center bg-cocoa-4 pb-5 shadow-2xl transition-opacity duration-200 lg:flex ${hover ? 'opacity-100' : 'opacity-0'}`} style={{ borderRadius: '99px 99px 0 0' }}>
-        <span className="absolute inset-x-0 bottom-0 h-9 border-t-2 border-gold bg-cocoa-2" />
-        {hover && <ProductArt key={hover.slug} p={hover} alt="" className={`fade-in relative ${hover.shape === 'jar' ? 'h-[140px]' : 'h-[210px]'}`} sizes="120px" />}
+      <div ref={box} aria-hidden="true" className={`pointer-events-none fixed left-0 top-0 z-30 hidden h-[270px] w-[210px] items-end justify-center overflow-hidden border-2 border-gold bg-black shadow-2xl transition-opacity duration-200 lg:flex ${hover ? 'opacity-100' : 'opacity-0'}`} style={{ borderRadius: '99px 99px 0 0' }}>
+        {hover?.scene && <Scene key={hover.slug} p={hover} alt="" className="fade-in absolute inset-0 h-full w-full" sizes="210px" />}
+        {hover && !hover.scene && <ProductArt key={hover.slug} p={hover} alt="" className={`fade-in relative ${hover.shape === 'jar' ? 'h-[140px]' : 'h-[210px]'}`} sizes="120px" />}
       </div>
     </div>
   );

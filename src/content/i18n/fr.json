@@ -105,6 +105,11 @@
       ],
       "message": "Bonjour Terclaire, j’aimerais un conseil. Ma préoccupation : {need}. Quel soin me proposez-vous ?",
       "note": "Nos soins sont des cosmétiques. Pour une plaie, une éruption ou une douleur, voyez d’abord un médecin."
+    },
+    "family": {
+      "title": "Dix-sept soins, une seule famille",
+      "text": "Choisissez un flacon pour découvrir son rituel et son prix.",
+      "alt": "Les dix-sept soins T-Flawless réunis sur un marbre noir veiné d’or"
     }
   },
   "shop": {
@@ -143,7 +148,8 @@
     "with": "Il s’accompagne bien de",
     "buy": "Ajouter au panier",
     "crumb": "Tous les soins",
-    "ref": "Référence"
+    "ref": "Référence",
+    "zoom": "Agrandir la photo"
   },
   "cart": {
     "title": "Votre panier",

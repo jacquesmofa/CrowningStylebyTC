@@ -3,7 +3,7 @@ import Flacon from '../components/Flacons';
 import { WhatsApp } from '../components/Icons';
 import { fill, useLang } from '../lib/i18n';
 import { wa } from '../lib/shop';
-import { PHOTOS } from '../lib/photos';
+import { photo } from '../lib/photos';
 import Photo from '../components/Photo';
 
 export default function Fragrance() {
@@ -20,7 +20,7 @@ export default function Fragrance() {
             <h1 className="font-display" style={{ fontSize: 'clamp(2.9rem, 6vw, 5.6rem)', lineHeight: 1, textWrap: 'balance' }}>{f.title}</h1>
             <p className="mt-8 max-w-[33rem] text-[1.15rem] leading-relaxed text-haze">{f.text}</p>
           </div>
-          <Photo p={PHOTOS[2]} eager sizes="(min-width:1024px) 34vw, 92vw" className="mx-auto aspect-[4/5] max-h-[560px] w-full max-w-[440px] border-b-2 border-gold object-cover object-[50%_60%]" style={{ borderRadius: '999px 999px 0 0' }} />
+          <Photo p={photo('7702669')} eager sizes="(min-width:1024px) 34vw, 92vw" className="mx-auto aspect-[4/5] max-h-[560px] w-full max-w-[440px] border-b-2 border-gold object-cover object-[50%_60%]" style={{ borderRadius: '999px 999px 0 0' }} />
         </div>
         <ul className="m-0 grid list-none grid-cols-2 items-end p-0 lg:grid-cols-4">
           {(f.families as [string, string][]).map(([n, d], i) => (

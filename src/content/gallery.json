@@ -19,12 +19,12 @@
       }
     },
     {
-      "src": "https://images.pexels.com/photos/7702669/pexels-photo-7702669.jpeg",
-      "w": 496,
-      "h": 650,
+      "src": "/media/scenes/molato-soap.webp",
+      "w": 1200,
+      "h": 1500,
       "alt": {
-        "fr": "Flacon de parfum doré, son bouchon posé à côté, dans la pénombre",
-        "en": "Gold perfume bottle with its cap beside it, in low light"
+        "fr": "Molato Soap T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Molato Soap on black marble veined with gold"
       }
     },
     {
@@ -37,12 +37,12 @@
       }
     },
     {
-      "src": "https://images.pexels.com/photos/9832103/pexels-photo-9832103.jpeg",
-      "w": 434,
-      "h": 650,
+      "src": "/media/scenes/glow-oil.webp",
+      "w": 1200,
+      "h": 1500,
       "alt": {
-        "fr": "Une huile parfumée posée au poignet avec un roll-on",
-        "en": "Perfume oil rolled onto a wrist"
+        "fr": "Glow Oil T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Glow Oil on black marble veined with gold"
       }
     },
     {
@@ -64,12 +64,30 @@
       }
     },
     {
-      "src": "https://images.pexels.com/photos/6693896/pexels-photo-6693896.jpeg",
-      "w": 433,
+      "src": "/media/scenes/face-serum.webp",
+      "w": 1200,
+      "h": 1500,
+      "alt": {
+        "fr": "Face Serum T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Face Serum on black marble veined with gold"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/9832103/pexels-photo-9832103.jpeg",
+      "w": 434,
       "h": 650,
       "alt": {
-        "fr": "Roll-ons en verre ambré alignés",
-        "en": "Amber glass roll-on bottles in a row"
+        "fr": "Une huile parfumée posée au poignet avec un roll-on",
+        "en": "Perfume oil rolled onto a wrist"
+      }
+    },
+    {
+      "src": "/media/scenes/body-butter.webp",
+      "w": 1200,
+      "h": 1500,
+      "alt": {
+        "fr": "Body Butter T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Body Butter on black marble veined with gold"
       }
     },
     {
@@ -82,12 +100,12 @@
       }
     },
     {
-      "src": "https://images.pexels.com/photos/30754235/pexels-photo-30754235.jpeg",
-      "w": 487,
+      "src": "https://images.pexels.com/photos/7702669/pexels-photo-7702669.jpeg",
+      "w": 496,
       "h": 650,
       "alt": {
-        "fr": "Pot de beurre corporel tenu dans une main",
-        "en": "Jar of body butter held in one hand"
+        "fr": "Flacon de parfum doré, son bouchon posé à côté, dans la pénombre",
+        "en": "Gold perfume bottle with its cap beside it, in low light"
       }
     },
     {
@@ -100,12 +118,30 @@
       }
     },
     {
-      "src": "https://images.pexels.com/photos/6728325/pexels-photo-6728325.jpeg",
-      "w": 433,
-      "h": 650,
+      "src": "/media/scenes/body-lotion.webp",
+      "w": 1200,
+      "h": 1500,
       "alt": {
-        "fr": "Femme en peignoir noir assise au bord de la baignoire",
-        "en": "Woman in a black robe sitting on the edge of a bath"
+        "fr": "Body Lotion T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Body Lotion on black marble veined with gold"
+      }
+    },
+    {
+      "src": "/media/scenes/black-soap.webp",
+      "w": 1200,
+      "h": 1500,
+      "alt": {
+        "fr": "Black Soap T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Black Soap on black marble veined with gold"
+      }
+    },
+    {
+      "src": "/media/scenes/face-cream.webp",
+      "w": 1200,
+      "h": 1500,
+      "alt": {
+        "fr": "Face Cream T-Flawless sur un marbre noir veiné d’or",
+        "en": "T-Flawless Face Cream on black marble veined with gold"
       }
     }
   ]

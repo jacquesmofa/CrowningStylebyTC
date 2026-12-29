@@ -1,25 +1,30 @@
 import type { Product } from '../lib/shop';
+import sizes_ from '../content/photo-sizes.json';
 import { asset, small } from '../lib/shop';
 
+const SIZES = sizes_ as unknown as Record<string, [number, number, number]>;
+
 /**
- * The product: its photo, or a gold line drawing of its container while the photo is missing
- * (Face Serum, Black Soap, both Medicated products, both balms, Glow Oil: see PLACEHOLDERS.md).
+ * The product cut out on a transparent background. A product added later without a photo
+ * gets a gold line drawing of its container instead.
  * Set the height with className; the width follows.
  */
 export default function ProductArt({ p, className = '', sizes = '200px', eager = false, alt }: { p: Product; className?: string; sizes?: string; eager?: boolean; alt?: string }) {
-  if (p.image)
+  if (p.image) {
+    const [w, h, sw] = SIZES[p.slug] ?? [360, 1100, 170];
     return (
       <img
         src={asset(p.image)}
-        srcSet={`${small(p.image)} ${p.shape === 'jar' ? 374 : 170}w, ${asset(p.image)} ${p.shape === 'jar' ? 491 : 340}w`}
+        srcSet={`${small(p.image)} ${sw}w, ${asset(p.image)} ${w}w`}
         sizes={sizes}
         alt={alt ?? `${p.name} T-Flawless, ${p.size}`}
-        width={p.shape === 'jar' ? 491 : 340}
-        height={p.shape === 'jar' ? 690 : 1100}
+        width={w}
+        height={h}
         loading={eager ? 'eager' : 'lazy'}
         className={`w-auto object-contain ${className}`}
       />
     );
+  }
   const words = p.name.replace(/^Medicated /, 'Medicated|').split('|').flatMap((w) => (w === 'Medicated' ? [w] : w.length > 13 ? w.split(' ') : [w]));
   const jar = p.shape === 'jar';
   const w = jar ? 240 : 150;

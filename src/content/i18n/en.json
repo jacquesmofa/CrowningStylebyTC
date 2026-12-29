@@ -105,6 +105,11 @@
       ],
       "message": "Hello Terclaire, I would like some advice. My concern: {need}. Which product do you suggest?",
       "note": "Our products are cosmetics. For a wound, a rash or pain, see a doctor first."
+    },
+    "family": {
+      "title": "Seventeen products, one family",
+      "text": "Choose a bottle to see its ritual and its price.",
+      "alt": "The seventeen T-Flawless products together on black marble veined with gold"
     }
   },
   "shop": {
@@ -143,7 +148,8 @@
     "with": "Goes well with",
     "buy": "Add to basket",
     "crumb": "All products",
-    "ref": "Reference"
+    "ref": "Reference",
+    "zoom": "Enlarge photo"
   },
   "cart": {
     "title": "Your basket",

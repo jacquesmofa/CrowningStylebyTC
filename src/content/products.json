@@ -9,6 +9,7 @@
       "category": "corps",
       "shape": "pump",
       "image": "/media/produits/body-lotion.webp",
+      "scene": "/media/scenes/body-lotion.webp",
       "available": true,
       "fr": {
         "kind": "Lait corporel",
@@ -29,7 +30,8 @@
       "price": 12000,
       "category": "visage",
       "shape": "dropper",
-      "image": "",
+      "image": "/media/produits/face-serum.webp",
+      "scene": "/media/scenes/face-serum.webp",
       "available": true,
       "fr": {
         "kind": "Sérum visage",
@@ -51,6 +53,7 @@
       "category": "bain",
       "shape": "jar",
       "image": "/media/produits/molato-soap.webp",
+      "scene": "/media/scenes/molato-soap.webp",
       "available": true,
       "fr": {
         "kind": "Savon crémeux en pot",
@@ -71,7 +74,8 @@
       "price": 14000,
       "category": "bain",
       "shape": "jar",
-      "image": "",
+      "image": "/media/produits/black-soap.webp",
+      "scene": "/media/scenes/black-soap.webp",
       "available": true,
       "fr": {
         "kind": "Savon noir en pot",
@@ -93,6 +97,7 @@
       "category": "cible",
       "shape": "dropper",
       "image": "/media/produits/knuckle-cleanser.webp",
+      "scene": "/media/scenes/knuckle-cleanser.webp",
       "available": true,
       "fr": {
         "kind": "Soin des jointures",
@@ -114,6 +119,7 @@
       "category": "visage",
       "shape": "jar",
       "image": "/media/produits/face-cream.webp",
+      "scene": "/media/scenes/face-cream.webp",
       "available": true,
       "fr": {
         "kind": "Crème visage",
@@ -135,6 +141,7 @@
       "category": "corps",
       "shape": "pump",
       "image": "/media/produits/body-moisturizer.webp",
+      "scene": "/media/scenes/body-moisturizer.webp",
       "available": true,
       "fr": {
         "kind": "Hydratant corporel",
@@ -155,7 +162,8 @@
       "price": 35000,
       "category": "corps",
       "shape": "pump",
-      "image": "",
+      "image": "/media/produits/medicated-body-moisturizer.webp",
+      "scene": "/media/scenes/medicated-body-moisturizer.webp",
       "available": true,
       "fr": {
         "kind": "Hydratant corporel « Medicated »",
@@ -177,6 +185,7 @@
       "category": "bain",
       "shape": "pump",
       "image": "/media/produits/shower-gel.webp",
+      "scene": "/media/scenes/shower-gel.webp",
       "available": true,
       "fr": {
         "kind": "Gel douche",
@@ -197,7 +206,8 @@
       "price": 15000,
       "category": "bain",
       "shape": "pump",
-      "image": "",
+      "image": "/media/produits/medicated-shower-gel.webp",
+      "scene": "/media/scenes/medicated-shower-gel.webp",
       "available": true,
       "fr": {
         "kind": "Gel douche « Medicated »",
@@ -219,6 +229,7 @@
       "category": "corps",
       "shape": "jar",
       "image": "/media/produits/body-butter.webp",
+      "scene": "/media/scenes/body-butter.webp",
       "available": true,
       "fr": {
         "kind": "Beurre corporel",
@@ -239,7 +250,8 @@
       "price": 25000,
       "category": "corps",
       "shape": "pump",
-      "image": "/media/produits/caramel-skin.webp",
+      "image": "/media/produits/body-lotion-caramel-skin.webp",
+      "scene": "/media/scenes/body-lotion-caramel-skin.webp",
       "available": true,
       "fr": {
         "kind": "Lait corporel, gamme Caramel Skin",
@@ -260,7 +272,8 @@
       "price": 30000,
       "category": "corps",
       "shape": "pump",
-      "image": "/media/produits/glow-white.webp",
+      "image": "/media/produits/body-lotion-glow-white.webp",
+      "scene": "/media/scenes/body-lotion-glow-white.webp",
       "available": true,
       "fr": {
         "kind": "Lait corporel, gamme Glow White",
@@ -281,7 +294,8 @@
       "price": 38000,
       "category": "corps",
       "shape": "bottle",
-      "image": "/media/produits/extra-white.webp",
+      "image": "/media/produits/body-lotion-extra-white.webp",
+      "scene": "/media/scenes/body-lotion-extra-white.webp",
       "available": true,
       "fr": {
         "kind": "Lait corporel, gamme Extra White",
@@ -302,7 +316,8 @@
       "price": 20000,
       "category": "visage",
       "shape": "jar",
-      "image": "",
+      "image": "/media/produits/face-healing-balm.webp",
+      "scene": "/media/scenes/face-healing-balm.webp",
       "available": true,
       "fr": {
         "kind": "Baume visage",
@@ -323,7 +338,8 @@
       "price": 17000,
       "category": "corps",
       "shape": "bottle",
-      "image": "",
+      "image": "/media/produits/glow-oil.webp",
+      "scene": "/media/scenes/glow-oil.webp",
       "available": true,
       "fr": {
         "kind": "Huile corporelle",
@@ -344,7 +360,8 @@
       "price": 17000,
       "category": "cible",
       "shape": "jar",
-      "image": "",
+      "image": "/media/produits/heal-foot-balm.webp",
+      "scene": "/media/scenes/heal-foot-balm.webp",
       "available": true,
       "fr": {
         "kind": "Baume pour les pieds",

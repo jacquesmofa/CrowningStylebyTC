@@ -11,7 +11,10 @@ export type Product = {
   price: number;
   category: 'bain' | 'corps' | 'visage' | 'cible';
   shape: 'pump' | 'bottle' | 'jar' | 'dropper';
+  /** Cut-out on a transparent background. */
   image: string;
+  /** The same product standing on the marble. */
+  scene?: string;
   available: boolean;
   fr: { kind: string; line: string; use: string };
   en: { kind: string; line: string; use: string };

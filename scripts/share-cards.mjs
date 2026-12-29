@@ -21,26 +21,36 @@ h1{font:400 84px/1 I;position:absolute;left:64px;top:190px;width:620px}p{positio
 .al{position:absolute;right:70px;bottom:0;width:420px;height:570px;border-radius:220px 220px 0 0;background:#442D27;overflow:hidden}.al i{position:absolute;left:0;right:0;bottom:0;height:66px;background:#33211D;border-top:3px solid #DDAE62}.al img,.al svg{position:absolute;bottom:34px;left:50%;transform:translateX(-50%)}`;
 const img = (p, h) => `<img src="${b64('public' + p.image, 'image/webp')}" style="height:${h}px">`;
 const by = (s) => products.find((p) => p.slug === s);
-const stairs = [['molato-soap', 118, 90, '#2B1C19'], ['body-butter', 122, 150, '#33211D'], ['shower-gel', 190, 215, '#3B2722'], ['body-lotion', 205, 285, '#442D27'], ['face-cream', 138, 355, '#4E342D']]
+const stairs = [['molato-soap', 118, 90, '#2B1C19'], ['face-serum', 150, 150, '#33211D'], ['glow-oil', 180, 215, '#3B2722'], ['body-lotion', 205, 285, '#442D27'], ['face-cream', 138, 355, '#4E342D']]
   .map(([s, h, b, c], i) => `<div class="st" style="left:${610 + i * 118}px;height:${b}px;background:${c}">${img(by(s), h)}</div>`).join('');
+const family = `<img src="${b64('public/media/scenes/famille.webp', 'image/webp')}" style="position:absolute;left:0;top:92px;width:1200px;mix-blend-mode:lighten">`;
 const TITLES = { home: (t) => [t.home.title, t.home.houses.title], shop: (t) => [t.shop.title, t.shop.text], fragrance: (t) => [t.fragrance.finder.title, t.fragrance.title], ritual: (t) => [t.ritual.title, t.ritual.text], gallery: (t) => [t.gallery.title, t.gallery.text], story: (t) => [t.nav.story, t.story.title], delivery: (t) => [t.delivery.title, t.delivery.text], contact: (t) => [t.contact.title, t.contact.text] };
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome', args: ['--no-sandbox'] });
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 const out = path.join(root, 'public/social');
 fs.mkdirSync(out, { recursive: true });
-const shot = async (body, file) => {
-  await page.setContent(`<html><head><style>${css}</style></head><body><div class="logo">${logo}</div>${body}</body></html>`);
+const shot = async (body, file, centre) => {
+  await page.setContent(`<html><head><style>${css}</style></head><body><div class="logo"${centre ? ' style="left:420px;top:34px;width:360px"' : ''}>${logo}</div>${body}</body></html>`);
   await page.evaluate(() => document.fonts.ready);
   fs.writeFileSync(path.join(out, file), await page.screenshot({ type: 'jpeg', quality: 84 }));
 };
 for (const lang of ['fr', 'en'])
   for (const [k, f] of Object.entries(TITLES)) {
     const [a, b] = f(T[lang]);
+    // The home and shop cards show the whole family.
+    if (k === 'home' || k === 'shop') {
+      await shot(`${family}<h1 style="left:0;width:1200px;text-align:center;top:128px;font-size:62px">${a}</h1>`, `${k}-${lang}.jpg`, true);
+      continue;
+    }
     const w = 540;
     await shot(`<h1 style="width:${w}px;font-size:${a.length > 24 ? 70 : 84}px">${a}</h1><p style="width:500px">${b}</p>${stairs}`, `${k}-${lang}.jpg`);
   }
 for (const p of products) {
+  if (p.scene) {
+    await shot(`<img src="${b64('public' + p.scene, 'image/webp')}" style="position:absolute;right:0;top:${p.shape === 'jar' ? -108 : p.shape === 'dropper' ? -85 : -6}px;width:${p.shape === 'jar' ? 640 : p.shape === 'dropper' ? 624 : 552}px;mix-blend-mode:lighten;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%)"><h1 style="width:560px;font-size:${p.name.length > 20 ? 66 : 82}px">${p.name}</h1><p>T-Flawless, ${p.size}<br><span style="font-size:44px;color:#F6E7DF">${String(p.price).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')} FCFA</span></p>`, `p-${p.slug}.jpg`);
+    continue;
+  }
   const pic = p.image ? img(p, p.shape === 'jar' ? 330 : p.shape === 'dropper' ? 390 : 470) : `<div style="position:absolute;inset:130px 40px 120px;display:grid;place-items:center;text-align:center;font:400 52px/1.05 I;color:#EBC588"><span>${p.name}</span></div>`;
   await shot(`<h1>${p.name}</h1><p>T-Flawless, ${p.size}<br><span style="font-size:44px;color:#F6E7DF">${String(p.price).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')} FCFA</span></p><div class="al"><i></i>${pic}</div>`, `p-${p.slug}.jpg`);
 }
