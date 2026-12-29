@@ -15,6 +15,7 @@ const PAGES: Record<RouteKey, ComponentType> = {
   product: lazy(() => import('./pages/ProductPage')),
   fragrance: lazy(() => import('./pages/Fragrance')),
   ritual: lazy(() => import('./pages/Ritual')),
+  gallery: lazy(() => import('./pages/Gallery')),
   story: lazy(() => import('./pages/Story')),
   delivery: lazy(() => import('./pages/Delivery')),
   contact: lazy(() => import('./pages/Contact')),

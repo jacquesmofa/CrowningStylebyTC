@@ -15,6 +15,7 @@ export const ROUTES = {
   product: { fr: '/soins/:slug', en: '/en/skincare/:slug' },
   fragrance: { fr: '/parfums', en: '/en/fragrance' },
   ritual: { fr: '/rituels', en: '/en/rituals' },
+  gallery: { fr: '/galerie', en: '/en/gallery' },
   story: { fr: '/notre-histoire', en: '/en/our-story' },
   delivery: { fr: '/livraison-paiement', en: '/en/delivery-payment' },
   contact: { fr: '/contact', en: '/en/contact' },

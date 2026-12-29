@@ -3,6 +3,8 @@ import Flacon from '../components/Flacons';
 import { WhatsApp } from '../components/Icons';
 import { fill, useLang } from '../lib/i18n';
 import { wa } from '../lib/shop';
+import { PHOTOS } from '../lib/photos';
+import Photo from '../components/Photo';
 
 export default function Fragrance() {
   const { t } = useLang();
@@ -13,9 +15,12 @@ export default function Fragrance() {
   return (
     <>
       <section className="candle relative overflow-hidden" style={{ '--x': '78%', '--y': '40%' } as React.CSSProperties}>
-        <div className="wrap relative pb-14 pt-14 lg:pb-16 lg:pt-20">
-          <h1 className="h1 max-w-[11em]">{f.title}</h1>
-          <p className="mt-8 max-w-[33rem] text-[1.15rem] leading-relaxed text-haze">{f.text}</p>
+        <div className="wrap relative grid items-center gap-x-16 gap-y-10 pb-14 pt-14 lg:grid-cols-[1.5fr_1fr] lg:pb-20 lg:pt-20">
+          <div>
+            <h1 className="font-display" style={{ fontSize: 'clamp(2.9rem, 6vw, 5.6rem)', lineHeight: 1, textWrap: 'balance' }}>{f.title}</h1>
+            <p className="mt-8 max-w-[33rem] text-[1.15rem] leading-relaxed text-haze">{f.text}</p>
+          </div>
+          <Photo p={PHOTOS[2]} eager sizes="(min-width:1024px) 34vw, 92vw" className="aspect-[4/5] max-h-[560px] w-full border-b-2 border-gold object-cover object-[50%_60%]" style={{ borderRadius: '999px 999px 0 0' }} />
         </div>
         <ul className="m-0 grid list-none grid-cols-2 items-end p-0 lg:grid-cols-4">
           {(f.families as [string, string][]).map(([n, d], i) => (

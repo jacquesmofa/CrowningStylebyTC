@@ -4,9 +4,11 @@ import Advice from '../components/Advice';
 import CollectionList from '../components/CollectionList';
 import Flacon from '../components/Flacons';
 import ProductArt from '../components/ProductArt';
+import Photo from '../components/Photo';
 import Stairs from '../components/Stairs';
 import { useCart } from '../lib/cart';
 import { money, useLang } from '../lib/i18n';
+import { PHOTOS } from '../lib/photos';
 import { asset, bySlug, small } from '../lib/shop';
 
 function Houses() {
@@ -90,6 +92,23 @@ function DayNight() {
   );
 }
 
+/** Four portraits climbing like the products on the first screen. */
+function GalleryStairs() {
+  const { t, to } = useLang();
+  return (
+    <section className="overflow-hidden pt-20 lg:pt-28">
+      <div className="wrap flex flex-wrap items-end justify-between gap-x-10 gap-y-5"><h2 className="h2 max-w-[11em]" data-reveal>{t.gallery.home}</h2><Link to={to('gallery')} className="link text-gold hover:text-silk">{t.gallery.cta}</Link></div>
+      <Link to={to('gallery')} aria-label={t.gallery.cta} className="mt-12 grid grid-cols-2 items-end sm:grid-cols-4">
+        {[3, 4, 6, 1].map((k, i) => (
+          <span key={k} className={`group block overflow-hidden border-t-2 border-gold ${['h-[230px] sm:h-[250px] lg:h-[330px]', 'h-[290px] sm:h-[310px] lg:h-[410px]', 'h-[230px] sm:h-[370px] lg:h-[490px]', 'h-[290px] sm:h-[430px] lg:h-[570px]'][i]}`}>
+            <Photo p={PHOTOS[k]} sizes="(min-width:640px) 25vw, 50vw" className="h-full w-full object-cover object-[50%_25%] transition-transform duration-[1200ms] group-hover:scale-[1.04]" />
+          </span>
+        ))}
+      </Link>
+    </section>
+  );
+}
+
 export default function Home() {
   const { t, to, lang } = useLang();
   const s = t.home.story;
@@ -137,6 +156,7 @@ export default function Home() {
           ))}
         </ol>
       </section>
+      <GalleryStairs />
       <Advice />
     </>
   );

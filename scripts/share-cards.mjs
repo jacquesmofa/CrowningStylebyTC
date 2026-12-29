@@ -23,7 +23,7 @@ const img = (p, h) => `<img src="${b64('public' + p.image, 'image/webp')}" style
 const by = (s) => products.find((p) => p.slug === s);
 const stairs = [['molato-soap', 118, 90, '#2B1C19'], ['body-butter', 122, 150, '#33211D'], ['shower-gel', 190, 215, '#3B2722'], ['body-lotion', 205, 285, '#442D27'], ['face-cream', 138, 355, '#4E342D']]
   .map(([s, h, b, c], i) => `<div class="st" style="left:${610 + i * 118}px;height:${b}px;background:${c}">${img(by(s), h)}</div>`).join('');
-const TITLES = { home: (t) => [t.home.title, t.home.houses.title], shop: (t) => [t.shop.title, t.shop.text], fragrance: (t) => [t.fragrance.finder.title, t.fragrance.title], ritual: (t) => [t.ritual.title, t.ritual.text], story: (t) => [t.nav.story, t.story.title], delivery: (t) => [t.delivery.title, t.delivery.text], contact: (t) => [t.contact.title, t.contact.text] };
+const TITLES = { home: (t) => [t.home.title, t.home.houses.title], shop: (t) => [t.shop.title, t.shop.text], fragrance: (t) => [t.fragrance.finder.title, t.fragrance.title], ritual: (t) => [t.ritual.title, t.ritual.text], gallery: (t) => [t.gallery.title, t.gallery.text], story: (t) => [t.nav.story, t.story.title], delivery: (t) => [t.delivery.title, t.delivery.text], contact: (t) => [t.contact.title, t.contact.text] };
 
 const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || '/usr/bin/google-chrome', args: ['--no-sandbox'] });
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });

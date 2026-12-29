@@ -1,58 +1,480 @@
 {
-  "meta": { "skip": "Aller au contenu", "menu": "Ouvrir le menu", "close": "Fermer", "switch": "English", "switchAria": "Voir cette page en anglais", "home": "Accueil Crowning Style by TC" },
-  "nav": { "shop": "Soins T-Flawless", "fragrance": "Parfums", "ritual": "Rituels", "story": "Notre histoire", "delivery": "Livraison et paiement", "contact": "Contact", "cart": "Panier" },
-  "common": { "add": "Ajouter", "added": "Ajouté", "addAria": "Ajouter {name} au panier", "see": "Voir le soin", "whatsapp": "Écrire sur WhatsApp", "total": "Total", "all": "Voir les 17 soins", "size": "Contenance", "photoSoon": "Dessin du produit", "less": "Un de moins", "more": "Un de plus", "remove": "Retirer" },
+  "meta": {
+    "skip": "Aller au contenu",
+    "menu": "Ouvrir le menu",
+    "close": "Fermer",
+    "switch": "English",
+    "switchAria": "Voir cette page en anglais",
+    "home": "Accueil Crowning Style by TC"
+  },
+  "nav": {
+    "shop": "Soins T-Flawless",
+    "fragrance": "Parfums",
+    "ritual": "Rituels",
+    "story": "Notre histoire",
+    "delivery": "Livraison et paiement",
+    "contact": "Contact",
+    "cart": "Panier",
+    "gallery": "Galerie"
+  },
+  "common": {
+    "add": "Ajouter",
+    "added": "Ajouté",
+    "addAria": "Ajouter {name} au panier",
+    "see": "Voir le soin",
+    "whatsapp": "Écrire sur WhatsApp",
+    "total": "Total",
+    "all": "Voir les 17 soins",
+    "size": "Contenance",
+    "photoSoon": "Dessin du produit",
+    "less": "Un de moins",
+    "more": "Un de plus",
+    "remove": "Retirer"
+  },
   "home": {
     "title": "À chaque reine, son rituel.",
     "intro": "Cinq marches, du bain au visage. Montez à votre rythme.",
-    "facts": ["MTN Mobile Money, Orange Money ou espèces à la livraison", "Une vraie personne vous conseille sur WhatsApp", "Les prix sont affichés, en francs CFA"],
-    "houses": { "title": "Venez pour le parfum. Restez pour l’éclat.", "a": { "title": "Les parfums", "text": "Parfums, brumes corporelles, roll-ons et huiles parfumées, choisis un par un depuis 2024.", "cta": "Trouver mon parfum" }, "b": { "title": "T-Flawless", "text": "La gamme de soins née en 2026, après un accident et beaucoup de recherche.", "cta": "Voir les soins" } },
-    "collection": { "title": "La collection", "text": "Dix-sept soins, un prix affiché pour chacun." },
-    "ritual": { "am": "Matin", "pm": "Soir", "aria": "Moment de la journée", "amTitle": "Le matin, on réveille", "amText": "Le gel douche, l’hydratant sur peau encore humide, puis les jointures.", "pmTitle": "Le soir, on répare", "pmText": "Le savon en pot, le beurre sur les zones sèches, puis la crème visage avant de dormir.", "addAll": "Ajouter les trois" },
-    "story": { "quote": "J’ai refusé que ce soit la fin de mon histoire.", "text": "Début 2026, une voiture a renversé Ndoye Terclaire. Des cicatrices, des taches sombres, puis la perte de confiance. Elle s’est mise à étudier le soin de la peau. T-Flawless est né de ce qu’elle a trouvé.", "cta": "Lire son histoire" },
-    "steps": { "title": "De votre téléphone à votre porte", "items": [["Choisissez", "Ajoutez vos soins au panier, à votre rythme."], ["Commandez", "Donnez votre nom, votre ville et votre quartier."], ["Confirmez", "Terclaire vous répond avec les frais et le délai de livraison."], ["Recevez", "Payez par MTN, Orange ou en espèces, puis profitez."]] },
-    "advice": { "title": "Vous hésitez ? Demandez à Terclaire.", "text": "Choisissez ce qui vous préoccupe. Votre message WhatsApp s’écrit tout seul.", "needs": ["Cicatrices", "Taches et teint irrégulier", "Aisselles ou cuisses sombres", "Acné", "Peau sèche", "Je ne sais pas encore"], "message": "Bonjour Terclaire, j’aimerais un conseil. Ma préoccupation : {need}. Quel soin me proposez-vous ?", "note": "Nos soins sont des cosmétiques. Pour une plaie, une éruption ou une douleur, voyez d’abord un médecin." }
+    "facts": [
+      "MTN Mobile Money, Orange Money ou espèces à la livraison",
+      "Une vraie personne vous conseille sur WhatsApp",
+      "Les prix sont affichés, en francs CFA"
+    ],
+    "houses": {
+      "title": "Venez pour le parfum. Restez pour l’éclat.",
+      "a": {
+        "title": "Les parfums",
+        "text": "Parfums, brumes corporelles, roll-ons et huiles parfumées, choisis un par un depuis 2024.",
+        "cta": "Trouver mon parfum"
+      },
+      "b": {
+        "title": "T-Flawless",
+        "text": "La gamme de soins née en 2026, après un accident et beaucoup de recherche.",
+        "cta": "Voir les soins"
+      }
+    },
+    "collection": {
+      "title": "La collection",
+      "text": "Dix-sept soins, un prix affiché pour chacun."
+    },
+    "ritual": {
+      "am": "Matin",
+      "pm": "Soir",
+      "aria": "Moment de la journée",
+      "amTitle": "Le matin, on réveille",
+      "amText": "Le gel douche, l’hydratant sur peau encore humide, puis les jointures.",
+      "pmTitle": "Le soir, on répare",
+      "pmText": "Le savon en pot, le beurre sur les zones sèches, puis la crème visage avant de dormir.",
+      "addAll": "Ajouter les trois"
+    },
+    "story": {
+      "quote": "J’ai refusé que ce soit la fin de mon histoire.",
+      "text": "Début 2026, une voiture a renversé Ndoye Terclaire. Des cicatrices, des taches sombres, puis la perte de confiance. Elle s’est mise à étudier le soin de la peau. T-Flawless est né de ce qu’elle a trouvé.",
+      "cta": "Lire son histoire"
+    },
+    "steps": {
+      "title": "De votre téléphone à votre porte",
+      "items": [
+        [
+          "Choisissez",
+          "Ajoutez vos soins au panier, à votre rythme."
+        ],
+        [
+          "Commandez",
+          "Donnez votre nom, votre ville et votre quartier."
+        ],
+        [
+          "Confirmez",
+          "Terclaire vous répond avec les frais et le délai de livraison."
+        ],
+        [
+          "Recevez",
+          "Payez par MTN, Orange ou en espèces, puis profitez."
+        ]
+      ]
+    },
+    "advice": {
+      "title": "Vous hésitez ? Demandez à Terclaire.",
+      "text": "Choisissez ce qui vous préoccupe. Votre message WhatsApp s’écrit tout seul.",
+      "needs": [
+        "Cicatrices",
+        "Taches et teint irrégulier",
+        "Aisselles ou cuisses sombres",
+        "Acné",
+        "Peau sèche",
+        "Je ne sais pas encore"
+      ],
+      "message": "Bonjour Terclaire, j’aimerais un conseil. Ma préoccupation : {need}. Quel soin me proposez-vous ?",
+      "note": "Nos soins sont des cosmétiques. Pour une plaie, une éruption ou une douleur, voyez d’abord un médecin."
+    }
   },
-  "shop": { "title": "Les soins T-Flawless", "text": "Dix-sept soins pour le bain, le corps, le visage, les mains et les pieds.", "search": "Chercher un soin", "placeholder": "Beurre, savon, crème visage…", "cats": { "tout": "Tout", "bain": "Bain", "corps": "Corps", "visage": "Visage", "cible": "Mains et pieds" }, "sort": "Trier", "sorts": { "rec": "Notre ordre", "up": "Du moins cher au plus cher", "down": "Du plus cher au moins cher" }, "count": "{n} soins", "one": "1 soin", "none": "Aucun soin ne porte ce nom. Essayez « savon » ou « crème ».", "reset": "Tout revoir" },
-  "product": { "use": "Comment l’utiliser", "first": "Avant la première fois", "firstText": "Testez une petite quantité sur l’avant-bras et attendez 24 heures. Si la peau rougit, gratte ou chauffe, n’utilisez pas le soin.", "ingredients": "Demander la liste des ingrédients", "ingredientsMsg": "Bonjour Terclaire, pouvez-vous m’envoyer la liste des ingrédients de : {name} ?", "ask": "Poser une question sur ce soin", "askMsg": "Bonjour Terclaire, j’ai une question sur : {name}.", "pay": "MTN Mobile Money, Orange Money ou espèces à la livraison", "deliver": "Frais et délai confirmés avec vous avant de payer", "with": "Il s’accompagne bien de", "buy": "Ajouter au panier", "crumb": "Tous les soins", "ref": "Référence" },
-  "cart": { "title": "Votre panier", "empty": "Votre panier est vide.", "emptyCta": "Découvrir les soins", "subtotal": "Total des soins", "delivery": "La livraison se confirme avec vous selon votre quartier.", "checkout": "Commander", "continue": "Continuer mes achats", "each": "l’unité" },
+  "shop": {
+    "title": "Les soins T-Flawless",
+    "text": "Dix-sept soins pour le bain, le corps, le visage, les mains et les pieds.",
+    "search": "Chercher un soin",
+    "placeholder": "Beurre, savon, crème visage…",
+    "cats": {
+      "tout": "Tout",
+      "bain": "Bain",
+      "corps": "Corps",
+      "visage": "Visage",
+      "cible": "Mains et pieds"
+    },
+    "sort": "Trier",
+    "sorts": {
+      "rec": "Notre ordre",
+      "up": "Du moins cher au plus cher",
+      "down": "Du plus cher au moins cher"
+    },
+    "count": "{n} soins",
+    "one": "1 soin",
+    "none": "Aucun soin ne porte ce nom. Essayez « savon » ou « crème ».",
+    "reset": "Tout revoir"
+  },
+  "product": {
+    "use": "Comment l’utiliser",
+    "first": "Avant la première fois",
+    "firstText": "Testez une petite quantité sur l’avant-bras et attendez 24 heures. Si la peau rougit, gratte ou chauffe, n’utilisez pas le soin.",
+    "ingredients": "Demander la liste des ingrédients",
+    "ingredientsMsg": "Bonjour Terclaire, pouvez-vous m’envoyer la liste des ingrédients de : {name} ?",
+    "ask": "Poser une question sur ce soin",
+    "askMsg": "Bonjour Terclaire, j’ai une question sur : {name}.",
+    "pay": "MTN Mobile Money, Orange Money ou espèces à la livraison",
+    "deliver": "Frais et délai confirmés avec vous avant de payer",
+    "with": "Il s’accompagne bien de",
+    "buy": "Ajouter au panier",
+    "crumb": "Tous les soins",
+    "ref": "Référence"
+  },
+  "cart": {
+    "title": "Votre panier",
+    "empty": "Votre panier est vide.",
+    "emptyCta": "Découvrir les soins",
+    "subtotal": "Total des soins",
+    "delivery": "La livraison se confirme avec vous selon votre quartier.",
+    "checkout": "Commander",
+    "continue": "Continuer mes achats",
+    "each": "l’unité"
+  },
   "checkout": {
-    "title": "Votre commande", "you": "Vous", "name": "Votre nom", "phone": "Votre téléphone", "phoneHint": "Le numéro qui recevra la demande de paiement", "email": "E-mail (facultatif)",
-    "where": "Livraison", "city": "Ville", "cityPick": "Choisissez votre ville", "other": "Une autre ville", "otherName": "Laquelle ?", "area": "Quartier", "landmark": "Point de repère (facultatif)", "landmarkHint": "Une pharmacie, une école, un carrefour…", "note": "Un mot pour Terclaire (facultatif)",
-    "pay": "Paiement", "methods": { "mtn": "MTN Mobile Money", "orange": "Orange Money", "cash": "Espèces à la livraison" },
-    "how": { "mtn": "Terclaire confirme les frais de livraison, puis vous validez le paiement sur votre téléphone avec votre code secret.", "orange": "Terclaire confirme les frais de livraison, puis vous validez le paiement sur votre téléphone avec votre code secret.", "cash": "Vous payez en espèces quand le colis est dans vos mains." },
+    "title": "Votre commande",
+    "you": "Vous",
+    "name": "Votre nom",
+    "phone": "Votre téléphone",
+    "phoneHint": "Le numéro qui recevra la demande de paiement",
+    "email": "E-mail (facultatif)",
+    "where": "Livraison",
+    "city": "Ville",
+    "cityPick": "Choisissez votre ville",
+    "other": "Une autre ville",
+    "otherName": "Laquelle ?",
+    "area": "Quartier",
+    "landmark": "Point de repère (facultatif)",
+    "landmarkHint": "Une pharmacie, une école, un carrefour…",
+    "note": "Un mot pour Terclaire (facultatif)",
+    "pay": "Paiement",
+    "methods": {
+      "mtn": "MTN Mobile Money",
+      "orange": "Orange Money",
+      "cash": "Espèces à la livraison"
+    },
+    "how": {
+      "mtn": "Terclaire confirme les frais de livraison, puis vous validez le paiement sur votre téléphone avec votre code secret.",
+      "orange": "Terclaire confirme les frais de livraison, puis vous validez le paiement sur votre téléphone avec votre code secret.",
+      "cash": "Vous payez en espèces quand le colis est dans vos mains."
+    },
     "secret": "Ne donnez jamais votre code secret, à personne, même pas à nous.",
-    "summary": "Récapitulatif", "deliveryFee": "Livraison", "deliveryTbc": "à confirmer", "send": "Envoyer ma commande", "sendNote": "WhatsApp s’ouvre avec votre commande déjà écrite. Il ne reste qu’à l’envoyer.", "payNow": "Payer maintenant", "sending": "Un instant…",
-    "errors": { "name": "Écrivez votre nom.", "phone": "Écrivez un numéro valide, par exemple 6 94 00 00 00.", "city": "Choisissez votre ville.", "other": "Écrivez le nom de votre ville.", "area": "Écrivez votre quartier.", "pay": "Le paiement n’a pas pu s’ouvrir. Envoyez votre commande sur WhatsApp, Terclaire s’en occupe." },
-    "wa": { "hello": "Bonjour Terclaire, voici ma commande", "total": "Total des soins", "name": "Nom", "phone": "Téléphone", "place": "Livraison", "landmark": "Repère", "pay": "Paiement", "note": "Note", "end": "Merci de me confirmer les frais et le délai de livraison." }
+    "summary": "Récapitulatif",
+    "deliveryFee": "Livraison",
+    "deliveryTbc": "à confirmer",
+    "send": "Envoyer ma commande",
+    "sendNote": "WhatsApp s’ouvre avec votre commande déjà écrite. Il ne reste qu’à l’envoyer.",
+    "payNow": "Payer maintenant",
+    "sending": "Un instant…",
+    "errors": {
+      "name": "Écrivez votre nom.",
+      "phone": "Écrivez un numéro valide, par exemple 6 94 00 00 00.",
+      "city": "Choisissez votre ville.",
+      "other": "Écrivez le nom de votre ville.",
+      "area": "Écrivez votre quartier.",
+      "pay": "Le paiement n’a pas pu s’ouvrir. Envoyez votre commande sur WhatsApp, Terclaire s’en occupe."
+    },
+    "wa": {
+      "hello": "Bonjour Terclaire, voici ma commande",
+      "total": "Total des soins",
+      "name": "Nom",
+      "phone": "Téléphone",
+      "place": "Livraison",
+      "landmark": "Repère",
+      "pay": "Paiement",
+      "note": "Note",
+      "end": "Merci de me confirmer les frais et le délai de livraison."
+    }
   },
-  "thanks": { "title": "Merci, {name}.", "titlePlain": "Merci.", "text": "Votre commande {id} est prête. Si WhatsApp ne s’est pas ouvert, touchez le bouton ci-dessous.", "paid": "Votre paiement est en cours de vérification. Terclaire vous écrit dès qu’il est confirmé.", "again": "Ouvrir WhatsApp", "next": "Et maintenant ?", "steps": ["Terclaire lit votre commande et confirme les frais de livraison.", "Vous payez avec le moyen choisi.", "Le colis part vers votre quartier."], "back": "Retour à la boutique", "none": "Aucune commande récente sur cet appareil." },
+  "thanks": {
+    "title": "Merci, {name}.",
+    "titlePlain": "Merci.",
+    "text": "Votre commande {id} est prête. Si WhatsApp ne s’est pas ouvert, touchez le bouton ci-dessous.",
+    "paid": "Votre paiement est en cours de vérification. Terclaire vous écrit dès qu’il est confirmé.",
+    "again": "Ouvrir WhatsApp",
+    "next": "Et maintenant ?",
+    "steps": [
+      "Terclaire lit votre commande et confirme les frais de livraison.",
+      "Vous payez avec le moyen choisi.",
+      "Le colis part vers votre quartier."
+    ],
+    "back": "Retour à la boutique",
+    "none": "Aucune commande récente sur cet appareil."
+  },
   "fragrance": {
-    "title": "Un parfum arrive avant vous, et reste après vous.", "text": "C’est par lui que tout a commencé. Depuis 2024, Terclaire choisit chaque flacon pour vous aider à trouver celui qui vous ressemble.",
-    "families": [["Parfums", "Des grandes maisons aux favoris du quotidien."], ["Brumes corporelles", "Un voile léger, à renouveler dans la journée."], ["Roll-ons", "Une touche précise, qui tient dans le sac."], ["Huiles parfumées", "Une trace douce, posée directement sur la peau."]],
-    "finder": { "title": "Trouvez votre signature", "text": "Trois réponses, et Terclaire vous propose des parfums disponibles aujourd’hui, avec leur prix.", "q": [["Pour quel moment ?", ["Tous les jours", "Le travail", "Une soirée", "Un mariage ou une fête", "Un cadeau"]], ["Quelle ambiance ?", ["Fraîche et propre", "Florale", "Gourmande et sucrée", "Boisée et profonde", "Surprenez-moi"]], ["Sous quelle forme ?", ["Parfum", "Brume corporelle", "Roll-on", "Huile parfumée", "Peu importe"]]], "cta": "Recevoir mes propositions", "message": "Bonjour Terclaire, je cherche ma signature.\nMoment : {a}\nAmbiance : {b}\nForme : {c}\nQu’avez-vous de disponible, et à quel prix ?", "card": "Votre demande" }
+    "title": "Un parfum arrive avant vous, et reste après vous.",
+    "text": "C’est par lui que tout a commencé. Depuis 2024, Terclaire choisit chaque flacon pour vous aider à trouver celui qui vous ressemble.",
+    "families": [
+      [
+        "Parfums",
+        "Des grandes maisons aux favoris du quotidien."
+      ],
+      [
+        "Brumes corporelles",
+        "Un voile léger, à renouveler dans la journée."
+      ],
+      [
+        "Roll-ons",
+        "Une touche précise, qui tient dans le sac."
+      ],
+      [
+        "Huiles parfumées",
+        "Une trace douce, posée directement sur la peau."
+      ]
+    ],
+    "finder": {
+      "title": "Trouvez votre signature",
+      "text": "Trois réponses, et Terclaire vous propose des parfums disponibles aujourd’hui, avec leur prix.",
+      "q": [
+        [
+          "Pour quel moment ?",
+          [
+            "Tous les jours",
+            "Le travail",
+            "Une soirée",
+            "Un mariage ou une fête",
+            "Un cadeau"
+          ]
+        ],
+        [
+          "Quelle ambiance ?",
+          [
+            "Fraîche et propre",
+            "Florale",
+            "Gourmande et sucrée",
+            "Boisée et profonde",
+            "Surprenez-moi"
+          ]
+        ],
+        [
+          "Sous quelle forme ?",
+          [
+            "Parfum",
+            "Brume corporelle",
+            "Roll-on",
+            "Huile parfumée",
+            "Peu importe"
+          ]
+        ]
+      ],
+      "cta": "Recevoir mes propositions",
+      "message": "Bonjour Terclaire, je cherche ma signature.\nMoment : {a}\nAmbiance : {b}\nForme : {c}\nQu’avez-vous de disponible, et à quel prix ?",
+      "card": "Votre demande"
+    }
   },
-  "ritual": { "title": "Composez votre rituel", "text": "Trois gestes, dans l’ordre. Gardez ceux qui vous conviennent, le total suit.", "steps": [["Laver", "Sous la douche"], ["Hydrater", "Sur peau encore humide"], ["Cibler", "Là où la peau en a besoin"]], "none": "Passer ce geste", "yours": "Votre rituel", "add": "Ajouter mon rituel", "empty": "Choisissez au moins un geste.", "tips": "Trois habitudes qui changent tout", "tipsList": [["Peau humide d’abord", "Un lait ou un beurre retient mieux l’eau quand il est posé juste après la douche."], ["Le soleil compte", "Couvrez les zones que vous soignez, ou utilisez une protection solaire en journée."], ["Un soin à la fois", "Ajoutez un nouveau produit tous les quelques jours. Vous saurez ainsi ce que votre peau aime."]] },
+  "ritual": {
+    "title": "Composez votre rituel",
+    "text": "Trois gestes, dans l’ordre. Gardez ceux qui vous conviennent, le total suit.",
+    "steps": [
+      [
+        "Laver",
+        "Sous la douche"
+      ],
+      [
+        "Hydrater",
+        "Sur peau encore humide"
+      ],
+      [
+        "Cibler",
+        "Là où la peau en a besoin"
+      ]
+    ],
+    "none": "Passer ce geste",
+    "yours": "Votre rituel",
+    "add": "Ajouter mon rituel",
+    "empty": "Choisissez au moins un geste.",
+    "tips": "Trois habitudes qui changent tout",
+    "tipsList": [
+      [
+        "Peau humide d’abord",
+        "Un lait ou un beurre retient mieux l’eau quand il est posé juste après la douche."
+      ],
+      [
+        "Le soleil compte",
+        "Couvrez les zones que vous soignez, ou utilisez une protection solaire en journée."
+      ],
+      [
+        "Un soin à la fois",
+        "Ajoutez un nouveau produit tous les quelques jours. Vous saurez ainsi ce que votre peau aime."
+      ]
+    ]
+  },
   "story": {
     "title": "Certaines marques commencent par un plan. La mienne a commencé par l’amour du parfum.",
     "by": "Ndoye Terclaire, fondatrice",
     "chapters": [
-      ["Bamenda", "Les débuts", ["Je suis Ndoye Terclaire, fondatrice de CrowningStylebyTC, née à Bamenda, au Cameroun. J’ai étudié à l’Université de Yaoundé I : une licence en histoire, puis des cours de master en histoire des relations internationales.", "Mais à côté de mes études, c’est le parfum qui tenait mon cœur. Des favoris du quotidien aux grandes maisons de luxe, j’étais captivée par la façon dont une odeur vous annonce avant que vous parliez, et reste après votre départ."]],
-      ["2024", "CrowningStylebyTC", ["En 2024, j’ai fait de cette passion CrowningStylebyTC : une collection de parfums, de brumes corporelles, de roll-ons et d’huiles parfumées, choisis avec soin pour vous aider à trouver le parfum qui n’appartient qu’à vous."]],
-      ["Début 2026", "L’accident", ["Puis, début 2026, une voiture m’a percutée.", "J’ai gardé des cicatrices au bras gauche et au genou droit, et des marques au visage et à la taille devenues de grandes taches sombres. Elles allaient plus loin que ma peau. Ma confiance s’est effacée, et j’ai traversé une période de dépression."]],
-      ["2026", "T-Flawless", ["J’ai refusé que ce soit la fin de mon histoire. J’ai voulu comprendre le soin de la peau. Quand j’ai enfin trouvé ce qui me convenait, la joie était trop précieuse pour la garder pour moi.", "C’est ainsi qu’est né T-FLAWLESS Skincare."]],
-      ["Aujourd’hui", "Notre promesse", ["J’accompagne des personnes qui vivent avec des cicatrices, un teint irrégulier, des zones sombres, de l’acné ou une peau sèche. Je propose chaque produit avec honnêteté et compréhension, parce que je sais ce que c’est de se regarder dans le miroir et de vouloir se reconnaître à nouveau.", "Pour moi, la beauté n’a jamais été une question de perfection. C’est retrouver sa confiance, et la fierté tranquille d’être soi."]]
+      [
+        "Bamenda",
+        "Les débuts",
+        [
+          "Je suis Ndoye Terclaire, fondatrice de CrowningStylebyTC, née à Bamenda, au Cameroun. J’ai étudié à l’Université de Yaoundé I : une licence en histoire, puis des cours de master en histoire des relations internationales.",
+          "Mais à côté de mes études, c’est le parfum qui tenait mon cœur. Des favoris du quotidien aux grandes maisons de luxe, j’étais captivée par la façon dont une odeur vous annonce avant que vous parliez, et reste après votre départ."
+        ]
+      ],
+      [
+        "2024",
+        "CrowningStylebyTC",
+        [
+          "En 2024, j’ai fait de cette passion CrowningStylebyTC : une collection de parfums, de brumes corporelles, de roll-ons et d’huiles parfumées, choisis avec soin pour vous aider à trouver le parfum qui n’appartient qu’à vous."
+        ]
+      ],
+      [
+        "Début 2026",
+        "L’accident",
+        [
+          "Puis, début 2026, une voiture m’a percutée.",
+          "J’ai gardé des cicatrices au bras gauche et au genou droit, et des marques au visage et à la taille devenues de grandes taches sombres. Elles allaient plus loin que ma peau. Ma confiance s’est effacée, et j’ai traversé une période de dépression."
+        ]
+      ],
+      [
+        "2026",
+        "T-Flawless",
+        [
+          "J’ai refusé que ce soit la fin de mon histoire. J’ai voulu comprendre le soin de la peau. Quand j’ai enfin trouvé ce qui me convenait, la joie était trop précieuse pour la garder pour moi.",
+          "C’est ainsi qu’est né T-FLAWLESS Skincare."
+        ]
+      ],
+      [
+        "Aujourd’hui",
+        "Notre promesse",
+        [
+          "J’accompagne des personnes qui vivent avec des cicatrices, un teint irrégulier, des zones sombres, de l’acné ou une peau sèche. Je propose chaque produit avec honnêteté et compréhension, parce que je sais ce que c’est de se regarder dans le miroir et de vouloir se reconnaître à nouveau.",
+          "Pour moi, la beauté n’a jamais été une question de perfection. C’est retrouver sa confiance, et la fierté tranquille d’être soi."
+        ]
+      ]
     ],
-    "end": "Alors venez pour le parfum, et restez pour l’éclat.", "sign": "Avec amour, Ndoye Terclaire", "note": "Ce récit est une expérience personnelle. Les résultats varient d’une peau à l’autre."
+    "end": "Alors venez pour le parfum, et restez pour l’éclat.",
+    "sign": "Avec amour, Ndoye Terclaire",
+    "note": "Ce récit est une expérience personnelle. Les résultats varient d’une peau à l’autre."
   },
   "delivery": {
-    "title": "Livraison et paiement", "text": "Pas besoin de carte bancaire. Votre téléphone suffit.",
-    "pays": [["MTN Mobile Money", "Vous validez sur votre téléphone, avec votre code secret."], ["Orange Money", "Vous validez sur votre téléphone, avec votre code secret."], ["Espèces à la livraison", "Vous payez quand le colis est dans vos mains."]],
-    "faq": [["Où livrez-vous ?", "Donnez votre ville et votre quartier au moment de commander. Terclaire vous confirme si la livraison est possible, à quel prix et en combien de temps."], ["Quand est-ce que je paie ?", "Jamais avant d’avoir reçu le total avec la livraison. Vous choisissez ensuite MTN, Orange ou espèces."], ["Est-ce que je peux offrir un soin ?", "Oui. Écrivez le nom et le numéro de la personne dans le mot pour Terclaire, au moment de commander."], ["J’habite à l’étranger. Puis-je commander pour ma famille ?", "Oui. Indiquez votre numéro, puis l’adresse et le téléphone de la personne qui recevra le colis au Cameroun."], ["Mon colis est abîmé. Que faire ?", "Prenez une photo à l’ouverture et envoyez-la tout de suite sur WhatsApp."]],
-    "safe": { "title": "Payez en sécurité", "items": ["Votre code secret reste secret. Nous ne le demandons jamais.", "Nos messages viennent seulement du +237 694 33 98 26.", "En cas de doute, ne payez pas et appelez-nous."] }
+    "title": "Livraison et paiement",
+    "text": "Pas besoin de carte bancaire. Votre téléphone suffit.",
+    "pays": [
+      [
+        "MTN Mobile Money",
+        "Vous validez sur votre téléphone, avec votre code secret."
+      ],
+      [
+        "Orange Money",
+        "Vous validez sur votre téléphone, avec votre code secret."
+      ],
+      [
+        "Espèces à la livraison",
+        "Vous payez quand le colis est dans vos mains."
+      ]
+    ],
+    "faq": [
+      [
+        "Où livrez-vous ?",
+        "Donnez votre ville et votre quartier au moment de commander. Terclaire vous confirme si la livraison est possible, à quel prix et en combien de temps."
+      ],
+      [
+        "Quand est-ce que je paie ?",
+        "Jamais avant d’avoir reçu le total avec la livraison. Vous choisissez ensuite MTN, Orange ou espèces."
+      ],
+      [
+        "Est-ce que je peux offrir un soin ?",
+        "Oui. Écrivez le nom et le numéro de la personne dans le mot pour Terclaire, au moment de commander."
+      ],
+      [
+        "J’habite à l’étranger. Puis-je commander pour ma famille ?",
+        "Oui. Indiquez votre numéro, puis l’adresse et le téléphone de la personne qui recevra le colis au Cameroun."
+      ],
+      [
+        "Mon colis est abîmé. Que faire ?",
+        "Prenez une photo à l’ouverture et envoyez-la tout de suite sur WhatsApp."
+      ]
+    ],
+    "safe": {
+      "title": "Payez en sécurité",
+      "items": [
+        "Votre code secret reste secret. Nous ne le demandons jamais.",
+        "Nos messages viennent seulement du +237 694 33 98 26.",
+        "En cas de doute, ne payez pas et appelez-nous."
+      ]
+    }
   },
-  "contact": { "title": "Parlons de vous", "text": "Une question sur un soin, un parfum ou une commande ? Terclaire vous répond.", "phone": "Téléphone et WhatsApp", "email": "E-mail", "wa": "Bonjour Terclaire, ", "form": "Écrire un message", "subject": "Votre message" , "send": "Ouvrir WhatsApp"},
-  "privacy": { "title": "Confidentialité", "updated": "28 décembre 2026", "body": [["Ce que nous recevons", "Quand vous commandez ou nous écrivez, vous nous donnez votre nom, votre téléphone, votre ville, votre quartier et le contenu de votre commande. Votre message passe par WhatsApp ou par e-mail."], ["À quoi cela sert", "Préparer votre commande, organiser la livraison et répondre à vos questions. Nous ne vendons pas vos informations."], ["Ce qui reste sur votre appareil", "Votre panier et votre dernière commande sont gardés dans votre navigateur, pas sur un serveur. Videz les données du site pour les effacer."], ["Votre paiement", "Le paiement se fait chez MTN, chez Orange ou en espèces. Nous ne voyons jamais votre code secret."], ["Vos demandes", "Pour consulter ou supprimer vos informations, écrivez à nterclaire@gmail.com."]] },
-  "notFound": { "title": "Cette marche n’existe pas", "text": "La page a changé d’adresse, ou le lien est incomplet.", "cta": "Revenir à l’accueil" },
-  "footer": { "text": "Parfums et soins de la peau, choisis au Cameroun par Ndoye Terclaire.", "shop": "Boutique", "help": "Aide", "privacy": "Confidentialité", "rights": "Tous droits réservés." }
+  "contact": {
+    "title": "Parlons de vous",
+    "text": "Une question sur un soin, un parfum ou une commande ? Terclaire vous répond.",
+    "phone": "Téléphone et WhatsApp",
+    "email": "E-mail",
+    "wa": "Bonjour Terclaire, ",
+    "form": "Écrire un message",
+    "subject": "Votre message",
+    "send": "Ouvrir WhatsApp"
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "updated": "28 décembre 2026",
+    "body": [
+      [
+        "Ce que nous recevons",
+        "Quand vous commandez ou nous écrivez, vous nous donnez votre nom, votre téléphone, votre ville, votre quartier et le contenu de votre commande. Votre message passe par WhatsApp ou par e-mail."
+      ],
+      [
+        "À quoi cela sert",
+        "Préparer votre commande, organiser la livraison et répondre à vos questions. Nous ne vendons pas vos informations."
+      ],
+      [
+        "Ce qui reste sur votre appareil",
+        "Votre panier et votre dernière commande sont gardés dans votre navigateur, pas sur un serveur. Videz les données du site pour les effacer."
+      ],
+      [
+        "Votre paiement",
+        "Le paiement se fait chez MTN, chez Orange ou en espèces. Nous ne voyons jamais votre code secret."
+      ],
+      [
+        "Vos demandes",
+        "Pour consulter ou supprimer vos informations, écrivez à nterclaire@gmail.com."
+      ]
+    ]
+  },
+  "notFound": {
+    "title": "Cette marche n’existe pas",
+    "text": "La page a changé d’adresse, ou le lien est incomplet.",
+    "cta": "Revenir à l’accueil"
+  },
+  "footer": {
+    "text": "Parfums et soins de la peau, choisis au Cameroun par Ndoye Terclaire.",
+    "shop": "Boutique",
+    "help": "Aide",
+    "privacy": "Confidentialité",
+    "rights": "Tous droits réservés."
+  },
+  "gallery": {
+    "title": "Des peaux de reines",
+    "text": "La peau, le parfum, le geste : entrez dans l’univers de Crowning Style by TC.",
+    "open": "Agrandir la photo",
+    "close": "Fermer",
+    "prev": "Photo précédente",
+    "next": "Photo suivante",
+    "home": "La beauté monte en lumière",
+    "cta": "Voir la galerie"
+  }
 }

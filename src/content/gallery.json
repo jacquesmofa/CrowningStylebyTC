@@ -1,0 +1,112 @@
+{
+  "photos": [
+    {
+      "src": "/media/photos/sourire.webp",
+      "w": 1400,
+      "h": 1364,
+      "alt": {
+        "fr": "Femme souriante en serviette blanche, des soins T-Flawless dans les mains",
+        "en": "Smiling woman in a white towel holding T-Flawless products"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/33170460/pexels-photo-33170460.jpeg",
+      "w": 520,
+      "h": 650,
+      "alt": {
+        "fr": "Femme noire qui rit, épaules nues, sur fond sombre",
+        "en": "Laughing Black woman with bare shoulders on a dark background"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/7702669/pexels-photo-7702669.jpeg",
+      "w": 496,
+      "h": 650,
+      "alt": {
+        "fr": "Flacon de parfum doré, son bouchon posé à côté, dans la pénombre",
+        "en": "Gold perfume bottle with its cap beside it, in low light"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/34524680/pexels-photo-34524680.jpeg",
+      "w": 520,
+      "h": 650,
+      "alt": {
+        "fr": "Portrait d’une femme noire portant une grande boucle d’oreille dorée",
+        "en": "Portrait of a Black woman wearing a large gold earring"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/9832103/pexels-photo-9832103.jpeg",
+      "w": 434,
+      "h": 650,
+      "alt": {
+        "fr": "Une huile parfumée posée au poignet avec un roll-on",
+        "en": "Perfume oil rolled onto a wrist"
+      }
+    },
+    {
+      "src": "/media/photos/bain.webp",
+      "w": 1400,
+      "h": 1688,
+      "alt": {
+        "fr": "Femme en serviette blanche assise, des soins T-Flawless contre elle",
+        "en": "Woman in a white towel, seated, holding T-Flawless products"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/28656264/pexels-photo-28656264.jpeg",
+      "w": 520,
+      "h": 650,
+      "alt": {
+        "fr": "Portrait d’une femme noire coiffée de nœuds bantous, créoles aux oreilles",
+        "en": "Portrait of a Black woman with Bantu knots and hoop earrings"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/6693896/pexels-photo-6693896.jpeg",
+      "w": 433,
+      "h": 650,
+      "alt": {
+        "fr": "Roll-ons en verre ambré alignés",
+        "en": "Amber glass roll-on bottles in a row"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/32707142/pexels-photo-32707142.jpeg",
+      "w": 520,
+      "h": 650,
+      "alt": {
+        "fr": "Femme noire souriante, les yeux fermés, dans la lumière",
+        "en": "Smiling Black woman with her eyes closed, in bright light"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/30754235/pexels-photo-30754235.jpeg",
+      "w": 487,
+      "h": 650,
+      "alt": {
+        "fr": "Pot de beurre corporel tenu dans une main",
+        "en": "Jar of body butter held in one hand"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/17153118/pexels-photo-17153118.jpeg",
+      "w": 433,
+      "h": 650,
+      "alt": {
+        "fr": "Femme noire aux cheveux afro qui applique une crème sur son visage",
+        "en": "Black woman with an afro applying cream to her face"
+      }
+    },
+    {
+      "src": "https://images.pexels.com/photos/6728325/pexels-photo-6728325.jpeg",
+      "w": 433,
+      "h": 650,
+      "alt": {
+        "fr": "Femme en peignoir noir assise au bord de la baignoire",
+        "en": "Woman in a black robe sitting on the edge of a bath"
+      }
+    }
+  ]
+}

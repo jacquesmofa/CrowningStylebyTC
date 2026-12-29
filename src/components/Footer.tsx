@@ -10,13 +10,13 @@ export default function Footer() {
     <footer className="border-t-2 border-gold bg-cocoa-1">
       <div className="wrap grid grid-cols-2 gap-x-8 gap-y-11 py-16 lg:grid-cols-[1.5fr_1fr_1fr_1.2fr]">
         <div className="col-span-2 lg:col-span-1">
-          <LogoFull label={SITE.name} className="h-auto w-[210px] text-gold" />
+          <LogoFull label={SITE.name} className="h-auto w-[210px]" />
           <p className="mt-6 max-w-[19rem] leading-relaxed text-haze">{t.footer.text}</p>
         </div>
         <div>
           <h2 className="text-[1.6rem] text-gold">{t.footer.shop}</h2>
           <ul className="mt-4 list-none space-y-3 p-0">
-            {(['shop', 'fragrance', 'ritual', 'story'] as const).map((k) => (
+            {(['shop', 'fragrance', 'ritual', 'gallery', 'story'] as const).map((k) => (
               <li key={k}>
                 <Link to={to(k)} className={a}>{t.nav[k]}</Link>
               </li>

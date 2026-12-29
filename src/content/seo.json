@@ -107,6 +107,30 @@
    }
   },
   {
+   "path": "/galerie",
+   "title": "Galerie : peau, parfum et rituels | CrowningStylebyTC",
+   "description": "La peau, le parfum et le geste en images : entrez dans l’univers de Crowning Style by TC et des soins T-Flawless, au Cameroun.",
+   "image": "https://crowningstylebytc.com/social/gallery-fr.jpg",
+   "lang": "fr",
+   "locale": "fr_CM",
+   "alternate": {
+    "lang": "en",
+    "path": "/en/gallery"
+   }
+  },
+  {
+   "path": "/en/gallery",
+   "title": "Gallery: skin, scent and rituals | CrowningStylebyTC",
+   "description": "Skin, scent and ritual in pictures: step into the world of Crowning Style by TC and T-Flawless skincare, made for queens in Cameroon.",
+   "image": "https://crowningstylebytc.com/social/gallery-en.jpg",
+   "lang": "en",
+   "locale": "en_US",
+   "alternate": {
+    "lang": "fr",
+    "path": "/galerie"
+   }
+  },
+  {
    "path": "/notre-histoire",
    "title": "L’histoire de Ndoye Terclaire | CrowningStylebyTC",
    "description": "De l’amour du parfum à la naissance de T-Flawless : Ndoye Terclaire raconte Bamenda, l’accident de 2026 et le chemin vers la confiance retrouvée.",
