@@ -39,7 +39,7 @@ export default function Footer() {
           </ul>
         </div>
       </div>
-      <div className="wrap"><p className="m-0 border-t border-cocoa-line py-6 text-[0.95rem] text-haze">© {new Date().getFullYear()} {SITE.name}. {t.footer.rights}</p></div>
+      <div className="wrap"><p className="m-0 border-t border-cocoa-line pb-24 pt-6 text-[0.95rem] sm:pb-10 sm:pr-24 text-haze">© {new Date().getFullYear()} {SITE.name}. {t.footer.rights}</p></div>
     </footer>
   );
 }

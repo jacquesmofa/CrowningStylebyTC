@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, type ComponentType } from 'react';
 import { BrowserRouter, MemoryRouter, Route, Routes, useLocation } from 'react-router-dom';
 import CartDrawer from './components/CartDrawer';
+import FloatingWhatsApp from './components/FloatingWhatsApp';
 import Footer from './components/Footer';
 import Header from './components/Header';
 import { CartProvider } from './lib/cart';
@@ -46,6 +47,7 @@ function Shell() {
         </Suspense>
       </main>
       <Footer />
+      <FloatingWhatsApp />
       <CartDrawer />
     </>
   );

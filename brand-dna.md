@@ -16,3 +16,4 @@
 - **Second moment:** palace doors that open on the two houses, Fragrance and T-Flawless.
 - **Logo:** redrawn as a vector from her shopping bag, in polished gold (bronze #A66E30 → gold #DDA64F → light #F8E0A6), asked for by the client on 28 Dec 2026. Files in `public/brand/`, component `src/components/Logo.tsx`; `<Crown deep>` on light backgrounds.
 - **Words:** Terclaire speaks plainly, in the first person on her story, never promising results. Products are cosmetics: no whitening, healing or medical claims beyond the names printed on the packaging.
+- **Floating WhatsApp button** (asked for 31 Dec 2026): bottom right on every page except checkout, WhatsApp green inside a gold ring, her number from `site.json`. On a product page the message names the product. File: `src/components/FloatingWhatsApp.tsx`.
