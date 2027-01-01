@@ -3,7 +3,7 @@
 | What | Where | Needed from Terclaire |
 | --- | --- | --- |
 | Web address | `src/content/site.json` (`url`), `index.html`, `server/wrangler.jsonc` | The final domain. Working address: crowningstylebytc.com (not bought, not checked) |
-| WhatsApp number | `site.json` | +237 694 33 98 26 comes from her shopping bag. Confirm it is on WhatsApp and receives orders |
+| Business number | `site.json` | +237 650 07 62 79 since 31 Dec 2026, for WhatsApp, calls, orders and payments. The number printed on her shopping bag is personal: never on the site. Confirm the new one is on WhatsApp, and which number receives Orange Money (650 is an MTN series) |
 | Instagram / TikTok | `site.json` (`socials`, hidden) | The bag says @crowningstyle26: on which network? |
 | Face Healing Balm photo | `public/media/*/face-healing-balm*` | The jar is small in the photo received (180 px wide): a closer one would be sharper |
 | Product scenes | `public/media/scenes` | All 17 of her photos received 28 Dec 2026, cut out and placed on one marble floor taken from her own pictures, so the shop looks consistent |
